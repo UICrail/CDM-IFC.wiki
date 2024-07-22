@@ -3,10 +3,8 @@ The representation of track alignment (curves, slopes, cant variations) is an es
 
 In addition, since railroad tracks (or roads...) are "ribbons" rather than infinitely thin lines in space, IfcCant will provide the corresponding "twist" information.
 
-# Geometry (sampled) representation in IFC
-IFC generally represents line geometries by a sequence of points. When the first and last point have the same coordinates, the line is closed into a loop. This representation is somewhat resource-intensive, as each point is an identified resource.
-
-The strength of this representation is that the intervals between successive points need not be straight lines: they can also be curves with detailed characteristics - arcs of circle, transition curves... reflecting track engineering practice.
+# Geographic data representation in IFC
+In IFC, (track) alignment is expressed by means of segments (horizontal, vertical, cant) in a cartesian coordinate system. In the present case, we chose the ETRS89-LCC Lambert Conformal Conic projection, following INSPIRE recommendations for pan-European, small scale application (less than 1:500,000).
 
 Since version 4.3 ADD1, IFC introduced the entity (class) IfcWellKnownText; quoting from [the IFC documentation](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcWellKnownText.htm): "A Well Known Text (WKT) literal is a structured textual representation of the definition of a coordinate reference systems according to ISO 19125-1:2004 or ISO 19162:2019." Still quoting from the same page, "This entity is not part of a standardized schema subset or implementation level", and it is not currently used for representing "polylines" (IFC term) composed of successive straight lines, i.e. "linestrings" in the sense of GeoSPARQL.
 
