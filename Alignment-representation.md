@@ -7,7 +7,7 @@ IfcAlignment is generalized by [IfcLinearPositioning](https://ifc43-docs.standar
 
 # Matching with other CDM elements
 
-In railway infrastructure applications, linear entities (tracks, multitrack lines, tunnels...) are predominant. Tracks and lines composing a network are represented, in the CDM, by various aspects, such as:
+In railway infrastructure applications, linear entities (tracks, multitrack lines, tunnels...) are predominant. Tracks and lines composing a network are represented in the CDM by various aspects, such as:
 * topology (reflecting the function "guiding rolling stock");
 * geographic positioning (geometry with respect to the surface of the earth);
 * geometry (for the purpose of track layout, kinematic analysis of circulating rolling stock on the track, or placement of infrastructure objects with respect to each other).
