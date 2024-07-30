@@ -16,8 +16,5 @@ Currently, topology is illustrated by RSM with, essentially, linear elements. Ge
 
 The proposed linking of IfcAlignment with other CDM model elements is further described in <insert link>.
 
-# Geographic data representation in IFC
-In IFC, (track) alignment is expressed by means of segments (horizontal, vertical, cant) in a cartesian coordinate system. In the present case, we chose the ETRS89-LCC Lambert Conformal Conic projection, following INSPIRE recommendations for pan-European, small scale application (less than 1:500,000).
-
 
 
