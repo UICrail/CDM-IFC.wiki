@@ -14,7 +14,7 @@ In railway infrastructure applications, linear entities (tracks, multitrack line
 
 Currently, topology is illustrated by RSM with, essentially, linear elements. Geographic positioning is taken care of by GeoSPARQL. IFC4.3 ADD2 provides all necessary representations of railway track "alignment" (parametric geometry), in particular thanks to the contributions of the IFC Rail project. Moreover, using IfcAlignment ensures a smooth interfacing will all other BIM-related aspects of railway infrastructure description, which is why the LinX4Rail project included IFC4.3 in the CDM federation.
 
-The proposed linking of IfcAlignment with other CDM model elements is further described in <insert link>.
+The proposed linking of IfcAlignment with other CDM model elements is further described in [[this page|Linking IFC into the CDM]].
 
 
 
