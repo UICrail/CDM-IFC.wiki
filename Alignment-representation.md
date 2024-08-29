@@ -18,7 +18,7 @@ title: IfcAlignment details (as UML) - for illustration only
 classDiagram
     IfcLinearPositioningElement <|-- IfcAlignment 
     IfcAlignment "1" -- "0..*" IfcRelNests
-    IfcRelNests : str Description
+    IfcRelNests : str Description [0..1]
     IfcRelNests "1"-- "1" IfcAlignmentHorizontal
     IfcRelNests "1"-- "0..1" IfcAlignmentVertical
     IfcRelNests "1"-- "0..1" IfcAlignmentCant
