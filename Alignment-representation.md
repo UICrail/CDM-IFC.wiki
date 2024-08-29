@@ -66,7 +66,7 @@ classDiagram
     Segment1 --> Segment2: hasNext
     Segment2 --> SegmentN: hasNext
     SegmentN: length=0
-    SegmentN --> EmptyList
+    SegmentN --> EmptyList: hasNext
  
 ```
 
