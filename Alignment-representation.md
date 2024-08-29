@@ -50,5 +50,13 @@ The multiplicity `[1:?]` of property `Related object` is subject to interpretati
 
 The same questions arise concerning the link (via `IfcRelNests` instances) between, say, `IfcAlignmentHorizontal` and its segmentation. IFC offers the possibility to provide several segmentations with different meanings, to be documented by properly annotating the `IfcRelNests` instances that links them.
 
+# More details about IFC
+
+The segments composing a [horizontal, or vertical, or cant] alignment are an ordered list in EXPRESS. Not sure how the order is managed in EXPRESS though. In its IfcOwl translation, the authors designed a particular ontology for creating lists: see [the LIST ontology by Pieter Pauwels and Walter Terkaj](https://pi.pauwel.be/evoc/list_W3ID/20151211/index.html#OWLList). The segment list is therefore set up, in RDF/OWL, as a **linked list**: each segment holds a pointer to the next segment.
+
+The last (non-empty) element in the list is a zero-length element, as required by IFC. Property StartPoint of this segment will effectively provide the end point of the alignment, this probably being the reason for requiring it.
+
+Then, the LIST ontology requires the list to be explicitly terminated by an instance of `EmptyList`, which is the next element after the zero-length element.
+
 
 
