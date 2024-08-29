@@ -34,6 +34,8 @@ classDiagram
     IfcRelNests "1"-- "0..1" IfcAlignmentVertical
     IfcRelNests "1"-- "0..1" IfcAlignmentCant
     IfcLinearElement <|-- IfcAlignmentHorizontal
+    IfcLinearElement <|-- IfcAlignmentVertical
+    IfcLinearElement <|-- IfcAlignmentCant
     IfcLinearElement <|-- IfcAlignmentSegment
     IfcAlignmentHorizontal "1" -- "0..*" IfcRelNests_copy
     IfcRelNests_copy : str Description [0..1]
