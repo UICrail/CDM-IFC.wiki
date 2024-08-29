@@ -5,6 +5,17 @@ In addition, since railroad tracks (or roads...) are "ribbons" rather than infin
 
 IfcAlignment is generalized by [IfcLinearPositioning](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcLinearPositioningElement.htm), an "entity describing positioning according to a curve". Under IfcLinearPositioning, there is no restriction to the description of such a curve, while IfcAlignment provides a wide but limited catalog of curve segments (line, circular arc, clothoid, etc.) for the user to assemble. IfcAlignment reflects current railway infrastructure design practice and gets the focus here, while the more general IfcLinearPositioning should not be ignored.
 
+# Context: respective responsibilities of ontologies under the CDM
+
+In railway infrastructure applications, linear entities (tracks, multi-track lines, tunnels...) are predominant. Tracks and lines composing a network are represented in the CDM by various aspects, such as:
+* topology (reflecting the function "guiding rolling stock");
+* geographic positioning (geometry with respect to the surface of the earth);
+* geometry (for the purpose of track layout, kinematic analysis of circulating rolling stock on the track, or placement of infrastructure objects with respect to each other);
+
+Currently, topology is illustrated by **RSM** with, essentially, linear elements. Geographic positioning is taken care of by **GeoSPARQL**. IFC4.3 ADD2 provides all necessary representations of railway track "alignment" (parametric geometry), in particular thanks to the contributions of the IFC Rail project. Moreover, using IfcAlignment ensures a smooth interfacing will all other BIM-related aspects of railway infrastructure description, which is why the LinX4Rail project included IFC4.3 in the CDM federation.
+
+The proposed linking of IfcAlignment with other CDM model elements is further described in [[this page|Linking IFC into the CDM]].
+
 # Alignment nesting
 
 ## Chosen variant
@@ -38,19 +49,6 @@ As shown above, the nesting is implemented by using IfcRelNests class instances 
 The multiplicity `[1:?]` of property `Related object` is subject to interpretation. Following the initial sentence in the referenced page, we assume that an `IfcAlignment` (the relating object) is associated with exactly one horizontal alignment and, optionally, one vertical and one cant alignment (reflecting common practice) but nothing forbids to instantiate more IfcRelNests, associating the same IfcAlignment instance with other horizontal, vertical, and cant alignments: indeed, property `isNestedBy` of class `IfcAlignment` has multiplicity `[0:?]`.
 
 The same questions arise concerning the link (via `IfcRelNests` instances) between, say, `IfcAlignmentHorizontal` and its segmentation. IFC offers the possibility to provide several segmentations with different meanings, to be documented by properly annotating the `IfcRelNests` instances that links them.
-
-
-
-# Matching with other CDM elements
-
-In railway infrastructure applications, linear entities (tracks, multi-track lines, tunnels...) are predominant. Tracks and lines composing a network are represented in the CDM by various aspects, such as:
-* topology (reflecting the function "guiding rolling stock");
-* geographic positioning (geometry with respect to the surface of the earth);
-* geometry (for the purpose of track layout, kinematic analysis of circulating rolling stock on the track, or placement of infrastructure objects with respect to each other).
-
-Currently, topology is illustrated by RSM with, essentially, linear elements. Geographic positioning is taken care of by GeoSPARQL. IFC4.3 ADD2 provides all necessary representations of railway track "alignment" (parametric geometry), in particular thanks to the contributions of the IFC Rail project. Moreover, using IfcAlignment ensures a smooth interfacing will all other BIM-related aspects of railway infrastructure description, which is why the LinX4Rail project included IFC4.3 in the CDM federation.
-
-The proposed linking of IfcAlignment with other CDM model elements is further described in [[this page|Linking IFC into the CDM]].
 
 
 
