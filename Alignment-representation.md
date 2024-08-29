@@ -18,6 +18,7 @@ title: IfcAlignment details (as UML) - for illustration only
 classDiagram
     IfcLinearPositioningElement <|-- IfcAlignment 
     IfcAlignment "1" -- "0..*" IfcRelNests
+    IfcRelNests : str Description
     IfcLinearElement <|-- IfcAlignmentHorizontal
     IfcLinearElement <|-- IfcAlignmentSegment
     IfcAlignmentHorizontal "1" -- "0..*" IfcRelNests_copy
@@ -30,7 +31,7 @@ classDiagram
 
 ## Meaning of the nesting
 
-As shown in the page referenced above, the nesting is implemented by using IfcRelNests class instances that have no definite meaning: only the (text) value of the optional property `Description` of the concerned IfcRelNests instance may tell you more, e.g. "originally planned alignment" and "alignment variant avoiding high-density areas" or the like.
+As shown above, the nesting is implemented by using IfcRelNests class instances that have no predefined meaning: only the (text) value of the optional property `Description` of the concerned IfcRelNests instance may tell you more, e.g. "originally planned alignment" and "alignment variant avoiding high-density areas" or the like.
 
 The multiplicity `[1:?]` of property `Related object` is subject to interpretation. Following the initial sentence in the referenced page, we assume that an `IfcAlignment` (the relating object) is associated with exactly one horizontal alignment and, optionally, one vertical and one cant alignment (reflecting common practice) but nothing forbids to instantiate more IfcRelNests, associating the same IfcAlignment instance with other horizontal, vertical, and cant alignments: indeed, property `isNestedBy` of class `IfcAlignment` has multiplicity `[0:?]`.
 
