@@ -16,6 +16,7 @@ IFC offers various nested structures to document alignment. The variant we illus
 title: IfcAlignment details (as UML) - for illustration only
 ---
 classDiagram
+    IfcAlignment --|> IfcLinearPositioningElement
     IfcAlignment "1" -- "0..*" IfcRelNests
     IfcRelNests "1"-- "1" IfcAlignmentHorizontal
     IfcRelNests "1"-- "0..1" IfcAlignmentVertical
