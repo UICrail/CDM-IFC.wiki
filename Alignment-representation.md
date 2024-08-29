@@ -62,7 +62,7 @@ Then, the LIST ontology requires the list to be explicitly terminated by an inst
 ---
 title: Linked list of segments
 ---
-class diagram
+classDiagram
     Segment1 --> Segment2: hasNext
     Segment2 --> SegmentN: hasNext
     SegmentN: length=0
