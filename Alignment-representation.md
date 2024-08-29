@@ -65,7 +65,7 @@ title: Linked list of segments (object diagram)
 classDiagram
     Segment1 --> Segment2: hasNext
     Segment2 --> SegmentN: hasNext
-    SegmentN: length=0
+    SegmentN: SegmentLength=0
     SegmentN --> EmptyList: hasNext
  
 ```
