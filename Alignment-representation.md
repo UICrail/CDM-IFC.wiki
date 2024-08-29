@@ -22,6 +22,7 @@ classDiagram
     IfcRelNests "1"-- "0..1" IfcAlignmentCant
     IfcAlignmentHorizontal "1" -- "0..*" IfcRelNests_copy
     IfcRelNests_copy "1" -- "1..*" IfcAlignmentSegment
+    IfcAlignmentSegment --|> IfcLinearElement
     IfcAlignmentSegment "1" -- "1" IfcAlignmentHorizontalSegment : DesignParameters
     
 ```
