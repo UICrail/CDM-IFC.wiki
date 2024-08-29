@@ -1,10 +1,3 @@
-# Track alignment in IFC
-The representation of track alignment (curves, slopes, cant variations) is an essential part of the IFC Rail project, and is now published as part of IFC 4.3 ADD2. It is a kind of "parametric geometry", where 3D curves in space are represented via their horizontal projection (IfcAlignmentHorizontal) and vertical projection (IfcAlignmentVertical). See the [IfcAlignment documentation](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcAlignment.htm).
-
-In addition, since railroad tracks (or roads...) are "ribbons" rather than infinitely thin lines in space, IfcCant will provide the corresponding "twist" information.
-
-IfcAlignment is generalized by [IfcLinearPositioning](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcLinearPositioningElement.htm), an "entity describing positioning according to a curve". Under IfcLinearPositioning, there is no restriction to the description of such a curve, while IfcAlignment provides a wide but limited catalog of curve segments (line, circular arc, clothoid, etc.) for the user to assemble. IfcAlignment reflects current railway infrastructure design practice and gets the focus here, while the more general IfcLinearPositioning should not be ignored.
-
 # Context: respective responsibilities of ontologies under the CDM
 
 In railway infrastructure applications, linear entities (tracks, multi-track lines, tunnels...) are predominant. Tracks and lines composing a network are represented in the CDM by various aspects, such as:
@@ -15,6 +8,13 @@ In railway infrastructure applications, linear entities (tracks, multi-track lin
 Currently, topology is illustrated by **RSM** with, essentially, linear elements. Geographic positioning is taken care of by **GeoSPARQL**. IFC4.3 ADD2 provides all necessary representations of railway track "alignment" (parametric geometry), in particular thanks to the contributions of the IFC Rail project. Moreover, using IfcAlignment ensures a smooth interfacing will all other BIM-related aspects of railway infrastructure description, which is why the LinX4Rail project included IFC4.3 in the CDM federation.
 
 The proposed linking of IfcAlignment with other CDM model elements is further described in [[this page|Linking IFC into the CDM]].
+
+# Track alignment in IFC
+The representation of track alignment (curves, slopes, cant variations) is an essential part of the IFC Rail project, and is now published as part of IFC 4.3 ADD2. It is a kind of "parametric geometry", where 3D curves in space are represented via their horizontal projection (IfcAlignmentHorizontal) and vertical projection (IfcAlignmentVertical). See the [IfcAlignment documentation](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcAlignment.htm).
+
+In addition, since railroad tracks (or roads...) are "ribbons" rather than infinitely thin lines in space, IfcCant will provide the corresponding "twist" information.
+
+IfcAlignment is generalized by [IfcLinearPositioning](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcLinearPositioningElement.htm), an "entity describing positioning according to a curve". Under IfcLinearPositioning, there is no restriction to the description of such a curve, while IfcAlignment provides a wide but limited catalog of curve segments (line, circular arc, clothoid, etc.) for the user to assemble. IfcAlignment reflects current railway infrastructure design practice and gets the focus here, while the more general IfcLinearPositioning should not be ignored.
 
 # Alignment nesting
 
