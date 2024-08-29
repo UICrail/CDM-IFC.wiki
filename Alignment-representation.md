@@ -5,11 +5,21 @@ In addition, since railroad tracks (or roads...) are "ribbons" rather than infin
 
 IfcAlignment is generalized by [IfcLinearPositioning](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcLinearPositioningElement.htm), an "entity describing positioning according to a curve". Under IfcLinearPositioning, there is no restriction to the description of such a curve, while IfcAlignment provides a wide but limited catalog of curve segments (line, circular arc, clothoid, etc.) for the user to assemble. IfcAlignment reflects current railway infrastructure design practice and gets the focus here, while the more general IfcLinearPositioning should not be ignored.
 
+# Alignment nesting
+
+## Chosen variant
+
 IFC offers various nested structures to document alignment. Our chosen variant is [illustrated here](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/concepts/Object_Composition/Nesting/Alignment_Layouts/Alignment_Layout_-_Horizontal,_Vertical_and_Cant/content.html).
+
+## Meaning of the nesting
+
+As shown in the referenced page, the nesting is implemented by using IfcRelNests class instances that have no definite meaning: only the (text) value of the optional property `Description` of the concerned IfcRelNests instance may tell you more.
+
+Although not explicitly stated, we may assume that an IfcAlignment
 
 # Matching with other CDM elements
 
-In railway infrastructure applications, linear entities (tracks, multitrack lines, tunnels...) are predominant. Tracks and lines composing a network are represented in the CDM by various aspects, such as:
+In railway infrastructure applications, linear entities (tracks, multi-track lines, tunnels...) are predominant. Tracks and lines composing a network are represented in the CDM by various aspects, such as:
 * topology (reflecting the function "guiding rolling stock");
 * geographic positioning (geometry with respect to the surface of the earth);
 * geometry (for the purpose of track layout, kinematic analysis of circulating rolling stock on the track, or placement of infrastructure objects with respect to each other).
