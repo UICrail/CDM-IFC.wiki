@@ -18,10 +18,10 @@ title: IfcAlignment details (as UML) - for illustration only
 classDiagram
     IfcLinearPositioningElement <|-- IfcAlignment 
     IfcAlignment "1" -- "0..*" IfcRelNests
+    IfcLinearElement <|-- IfcAlignmentHorizontal
     IfcRelNests "1"-- "1" IfcAlignmentHorizontal
     IfcRelNests "1"-- "0..1" IfcAlignmentVertical
     IfcRelNests "1"-- "0..1" IfcAlignmentCant
-    IfcLinearElement <|-- IfcAlignmentHorizontal
     IfcAlignmentHorizontal "1" -- "0..*" IfcRelNests_copy
     IfcRelNests_copy "1" -- "1..*" IfcAlignmentSegment
     IfcLinearElement <|-- IfcAlignmentSegment
