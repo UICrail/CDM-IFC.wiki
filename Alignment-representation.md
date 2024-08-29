@@ -58,5 +58,12 @@ The last (non-empty) element in the list is a zero-length element, as required b
 
 Then, the LIST ontology requires the list to be explicitly terminated by an instance of `EmptyList`, which is the next element after the zero-length element.
 
+```mermaid
+---
+title: Linked list of segments
+---
+
+```
+
 
 
