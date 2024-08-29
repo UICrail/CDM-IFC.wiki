@@ -13,9 +13,13 @@ IFC offers various nested structures to document alignment. The variant we illus
 
 ## Meaning of the nesting
 
-As shown in the page referenced above, the nesting is implemented by using IfcRelNests class instances that have no definite meaning: only the (text) value of the optional property `Description` of the concerned IfcRelNests instance may tell you more.
+As shown in the page referenced above, the nesting is implemented by using IfcRelNests class instances that have no definite meaning: only the (text) value of the optional property `Description` of the concerned IfcRelNests instance may tell you more, e.g. "originally planned alignment" and "alignment variant avoiding high-density areas" or the like.
 
-The multiplicity `[1:?]` of property `Related object` is subject to interpretation. Following the initial sentence in the referenced page, we assume that an `IfcAlignment` (the relating object) is associated with exactly one horizontal alignment and, optionally, one vertical and one cant alignment (reflecting common practice) but nothing forbids to instantiate more IfcRelNests, associating the same IfcAlignment instance with other horizontal, vertical, and cant alignments: indeed, property `isNestedBy` of class `IfcAlignment` has multiplicity `[1:?]`.
+The multiplicity `[1:?]` of property `Related object` is subject to interpretation. Following the initial sentence in the referenced page, we assume that an `IfcAlignment` (the relating object) is associated with exactly one horizontal alignment and, optionally, one vertical and one cant alignment (reflecting common practice) but nothing forbids to instantiate more IfcRelNests, associating the same IfcAlignment instance with other horizontal, vertical, and cant alignments: indeed, property `isNestedBy` of class `IfcAlignment` has multiplicity `[0:?]`.
+
+The same questions arise concerning the link (via `IfcRelNests` instances) between, say, `IfcAlignmentHorizontal` and its segmentation. IFC offers the possibility to provide several segmentations with different meanings, to be documented by properly annotating the `IfcRelNests` instances that links them.
+
+
 
 # Matching with other CDM elements
 
