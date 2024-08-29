@@ -14,7 +14,7 @@ The representation of track alignment (curves, slopes, cant variations) is an es
 
 In addition, since railroad tracks (or roads...) are "ribbons" rather than infinitely thin lines in space, IfcCant will provide the corresponding "twist" information.
 
-IfcAlignment is generalized by [IfcLinearPositioning](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcLinearPositioningElement.htm), an "entity describing positioning according to a curve". Under IfcLinearPositioning, there is no restriction to the description of such a curve, while IfcAlignment provides a wide but limited catalog of curve segments (line, circular arc, clothoid, etc.) for the user to assemble. IfcAlignment reflects current railway infrastructure design practice and gets the focus here, while the more general IfcLinearPositioning should not be ignored.
+IfcAlignment is generalized by [IfcLinearPositioning](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcLinearPositioningElement.htm), an "entity describing positioning according to a curve". Under `IfcLinearPositioning`, there is no restriction to the description of such a curve, while `IfcAlignment` provides a wide but limited catalog of curve segments (line, circular arc, clothoid, etc.) for the user to assemble. `IfcAlignment` reflects current railway infrastructure design practice and gets the focus here, while the more general `IfcLinearPositioning` should not be ignored.
 
 # Alignment nesting
 
@@ -46,7 +46,7 @@ classDiagram
 
 ## Meaning of the nesting
 
-As shown above, the nesting is implemented by using IfcRelNests class instances that have no predefined meaning: only the (text) value of the optional property `Description` of the concerned IfcRelNests instance may tell you more, e.g. "originally planned alignment" and "alignment variant avoiding high-density areas" or the like.
+As shown above, the nesting is implemented by using `IfcRelNests` class instances that have no predefined meaning: only the (text) value of the optional property `Description` of the concerned `IfcRelNests` instance may tell you more, e.g. "originally planned alignment" and "alignment variant avoiding high-density areas" or the like.
 
 The multiplicity `[1:?]` of property `Related object` is subject to interpretation. Following the initial sentence in the referenced page, we assume that an `IfcAlignment` (the relating object) is associated with exactly one horizontal alignment and, optionally, one vertical and one cant alignment (reflecting common practice) but nothing forbids to instantiate more IfcRelNests, associating the same IfcAlignment instance with other horizontal, vertical, and cant alignments: indeed, property `isNestedBy` of class `IfcAlignment` has multiplicity `[0:?]`.
 
