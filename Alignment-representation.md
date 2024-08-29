@@ -19,14 +19,15 @@ classDiagram
     IfcLinearPositioningElement <|-- IfcAlignment 
     IfcAlignment "1" -- "0..*" IfcRelNests
     IfcRelNests : str Description
+    IfcRelNests "1"-- "1" IfcAlignmentHorizontal
+    IfcRelNests "1"-- "0..1" IfcAlignmentVertical
+    IfcRelNests "1"-- "0..1" IfcAlignmentCant
     IfcLinearElement <|-- IfcAlignmentHorizontal
     IfcLinearElement <|-- IfcAlignmentSegment
     IfcAlignmentHorizontal "1" -- "0..*" IfcRelNests_copy
     IfcRelNests_copy "1" -- "1..*" IfcAlignmentSegment
     IfcAlignmentSegment "1" -- "1" IfcAlignmentHorizontalSegment : DesignParameters
-    IfcRelNests "1"-- "1" IfcAlignmentHorizontal
-    IfcRelNests "1"-- "0..1" IfcAlignmentVertical
-    IfcRelNests "1"-- "0..1" IfcAlignmentCant
+
 ```
 
 ## Meaning of the nesting
