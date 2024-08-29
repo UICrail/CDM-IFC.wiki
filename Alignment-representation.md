@@ -60,7 +60,7 @@ Then, the LIST ontology requires the list to be explicitly terminated by an inst
 
 ```mermaid
 ---
-title: Linked list of segments
+title: Linked list of segments (object diagram)
 ---
 classDiagram
     Segment1 --> Segment2: hasNext
