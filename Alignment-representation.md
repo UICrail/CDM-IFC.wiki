@@ -13,6 +13,18 @@ IFC offers various nested structures to document alignment. The variant we illus
 
 IfcAlignmment [1] --- [0..*] IfcRelNests [1] --- [0..*] IfcAlignmentHorizontal [1] --- [0..*] IfcRelNests [] --- [] IfcAlignmentSegment
 
+```mermaid
+---
+title: IfcAlignment details (as UML) - for illustration only
+---
+classDiagram
+    IfcAlignment "1" -- "0..*" IfcRelNests
+    IfcRelNests "1"-- "0..*" IfcAlignmentHorizontal
+    IfcAlignmentHorizontal "1" -- "0..*" IfcRelNests_copy
+
+    
+```
+
 ## Meaning of the nesting
 
 As shown in the page referenced above, the nesting is implemented by using IfcRelNests class instances that have no definite meaning: only the (text) value of the optional property `Description` of the concerned IfcRelNests instance may tell you more, e.g. "originally planned alignment" and "alignment variant avoiding high-density areas" or the like.
