@@ -11,7 +11,7 @@ IfcAlignment is generalized by [IfcLinearPositioning](https://ifc43-docs.standar
 
 IFC offers various nested structures to document alignment. The variant we illustrate is [documented here](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/concepts/Object_Composition/Nesting/Alignment_Layouts/Alignment_Layout_-_Horizontal,_Vertical_and_Cant/content.html). For readers' convenience, we may sum it up here, using UML-like conventions regarding multiplicities:
 
-IfcAlignmment [1] --- [0..*] IfcRelNests [1] --- [0..*] IfcAlignmentHorizontal [1] --- [0..*] IfcRelNests [] --- [] IfcAlignmentSegment
+IfcAlignmment [1] --- [0..*] IfcRelNests [1] --- [1..*] IfcAlignmentHorizontal [1] --- [0..*] IfcRelNests [] --- [] IfcAlignmentSegment
 
 ```mermaid
 ---
