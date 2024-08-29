@@ -9,13 +9,13 @@ IfcAlignment is generalized by [IfcLinearPositioning](https://ifc43-docs.standar
 
 ## Chosen variant
 
-IFC offers various nested structures to document alignment. Our chosen variant is [illustrated here](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/concepts/Object_Composition/Nesting/Alignment_Layouts/Alignment_Layout_-_Horizontal,_Vertical_and_Cant/content.html).
+IFC offers various nested structures to document alignment. The variant we illustrate is [documented here](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/concepts/Object_Composition/Nesting/Alignment_Layouts/Alignment_Layout_-_Horizontal,_Vertical_and_Cant/content.html).
 
 ## Meaning of the nesting
 
-As shown in the referenced page, the nesting is implemented by using IfcRelNests class instances that have no definite meaning: only the (text) value of the optional property `Description` of the concerned IfcRelNests instance may tell you more.
+As shown in the page referenced above, the nesting is implemented by using IfcRelNests class instances that have no definite meaning: only the (text) value of the optional property `Description` of the concerned IfcRelNests instance may tell you more.
 
-Although not explicitly stated, we may assume that an IfcAlignment
+The multiplicity `[1:?]` of property `Related object` is subject to interpretation. Following the initial sentence in the referenced page, we assume that an `IfcAlignment` (the relating object) is associated with exactly one horizontal alignment and, optionally, one vertical and one cant alignment (reflecting common practice) but nothing forbids to instantiate more IfcRelNests, associating the same IfcAlignment instance with other horizontal, vertical, and cant alignments: indeed, property `isNestedBy` of class `IfcAlignment` has multiplicity `[1:?]`.
 
 # Matching with other CDM elements
 
