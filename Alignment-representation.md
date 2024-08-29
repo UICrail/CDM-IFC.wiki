@@ -5,6 +5,8 @@ In addition, since railroad tracks (or roads...) are "ribbons" rather than infin
 
 IfcAlignment is generalized by [IfcLinearPositioning](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcLinearPositioningElement.htm), an "entity describing positioning according to a curve". Under IfcLinearPositioning, there is no restriction to the description of such a curve, while IfcAlignment provides a wide but limited catalog of curve segments (line, circular arc, clothoid, etc.) for the user to assemble. IfcAlignment reflects current railway infrastructure design practice and gets the focus here, while the more general IfcLinearPositioning should not be ignored.
 
+IFC offers various nested structures to document alignment. Our chosen variant is [illustrated here](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/concepts/Object_Composition/Nesting/Alignment_Layouts/Alignment_Layout_-_Horizontal,_Vertical_and_Cant/content.html).
+
 # Matching with other CDM elements
 
 In railway infrastructure applications, linear entities (tracks, multitrack lines, tunnels...) are predominant. Tracks and lines composing a network are represented in the CDM by various aspects, such as:
