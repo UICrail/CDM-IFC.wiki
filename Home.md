@@ -10,3 +10,8 @@ We currently use an IfcOWL version of Industry Foundation Classes 4.3 ADD2. See 
 
 # IFC links with the CDM
 See [[this page|https://github.com/UICrail/CDM-IFC/wiki/Linking-IFC-into-the-CDM]].
+
+# Data serialization
+The original IFC uses STEP, a text-based format. In its IfcOWL version, RDF is the obvious first answer. As IFC also handles geographic data, the question arises about using traditional geographic data formats such as WKT (Well-Known Text). Using WKT in conjunction with RDF is also being examined under the SemanticRSM developments.
+
+For IFC-specific aspects of using WKT, see [[this page|https://github.com/UICrail/CDM-IFC/wiki/WellKnownText-(WKT)-usage-in-IFC]]
