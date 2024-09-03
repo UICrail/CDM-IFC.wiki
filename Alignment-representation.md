@@ -74,3 +74,8 @@ classDiagram
 ## A better IfcAlignment representation in UML
 
 ![IfcAlignment illustration](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/IfcAlignment.png)
+
+## Serialization of a sample set
+The Scheibenberg (Germany) area was provided by the System Pillar as a sample set, using the CCS/TMS data model. The data are available in XML format. Alignment-related data are provided by the CCS/TMS model under the "Geometry Area". The elements found in the geometry area are very similar to those under IfcAlignment, so the Scheibenberg sample set was used as a testbed for the RSM-IFC coupling.
+
+The Scheibenberg data import results are available in the SemanticRSM GitHub; see in particular the code and the results (ttl file) under [the corresponding folder](https://github.com/UICrail/SemanticRSM/tree/main/Code/Import/SD1_import).
