@@ -1,1 +1,5 @@
-Provisional version used here is [available on this website](https://cramonell.github.io/ifc/ifcowl/IFC4X3_ADD2/actual/index-en.html#IfcObjectDefinition_List).
+IfcOwl is the generic name for RDF/OWL equivalents of IFC which is originally formulated in EXPRESS. They were initially proposed in 2016 by Pieter Pauwels and Walter Terkaj.
+
+IfcOwl is documented [[here|https://technical.buildingsmart.org/standards/ifc/ifc-formats/ifcowl/]] on the buildingSMART website.
+
+Provisional version used here, matching IFC 4.3 ADD2, is [available on this website](https://cramonell.github.io/ifc/ifcowl/IFC4X3_ADD2/actual/index-en.html#IfcObjectDefinition_List).
