@@ -73,3 +73,4 @@ classDiagram
 ```
 ## IfcAlignment thorougher representation in UML
 
+![IfcAlignment illustration](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/IfcAlignment.png)
