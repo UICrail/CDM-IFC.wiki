@@ -79,3 +79,5 @@ classDiagram
 The Scheibenberg (Germany) area was provided by the System Pillar as a sample set, using the CCS/TMS data model. The data are available in XML format. Alignment-related data are provided by the CCS/TMS model under the "Geometry Area". The elements found in the geometry area are very similar to those under IfcAlignment, so the Scheibenberg sample set was used as a testbed for the RSM-IFC coupling.
 
 The Scheibenberg data import results are available in the SemanticRSM GitHub; see in particular the code and the results (ttl file) under [the corresponding folder](https://github.com/UICrail/SemanticRSM/tree/main/Code/Import/SD1_import).
+
+The results look satisfactory. The overwhelming file size is not due to the chosen format, but rather to the fact that the original data encoded are survey data rather than alignment data: essentially, a succession thousands of short straight segments. Alignment data normally encompass sections, the length of which typically lies in the 100m - 10,000m range, so sections are never that numerous on such short line sections.
