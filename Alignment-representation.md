@@ -71,6 +71,6 @@ classDiagram
     SegmentN --> EmptyList: hasNext
  
 ```
-## IfcAlignment thorougher representation in UML
+## A better IfcAlignment representation in UML
 
 ![IfcAlignment illustration](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/IfcAlignment.png)
