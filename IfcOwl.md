@@ -1,4 +1,4 @@
-IfcOwl is the generic name for RDF/OWL equivalents of IFC, which is originally formulated in EXPRESS. They were initially proposed in 2016 by Pieter Pauwels and Walter Terkaj.
+IfcOwl is the generic name for RDF/OWL equivalents of IFC, which is originally formulated in EXPRESS. IfcOwl was initially proposed in 2016 by Pieter Pauwels and Walter Terkaj.
 
 IfcOwl is documented [[here|https://technical.buildingsmart.org/standards/ifc/ifc-formats/ifcowl/]] on the buildingSMART website.
 
