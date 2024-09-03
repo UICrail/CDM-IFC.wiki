@@ -52,7 +52,7 @@ The multiplicity `[1:?]` of property `Related object` is subject to interpretati
 
 The same questions arise concerning the link (via `IfcRelNests` instances) between, say, `IfcAlignmentHorizontal` and its segmentation. IFC offers the possibility to provide several segmentations with different meanings, to be documented by properly annotating the `IfcRelNests` instances that links them.
 
-# Alignment: dealing with an ordered list (a sequence) of segments
+## Alignment: dealing with an ordered list (a sequence) of segments
 
 The segments composing a [horizontal, or vertical, or cant] alignment are an ordered list in EXPRESS. Not sure how the order is managed in EXPRESS though. In its IfcOwl translation, the authors designed a particular ontology for creating sequences: see [the LIST ontology by Pieter Pauwels and Walter Terkaj](https://pi.pauwel.be/evoc/list_W3ID/20151211/index.html#OWLList). The segment list is therefore set up, in RDF/OWL, as a **linked list**: each segment holds a pointer to the next segment.
 
@@ -71,6 +71,5 @@ classDiagram
     SegmentN --> EmptyList: hasNext
  
 ```
-
-
+## IfcAlignment thorougher representation in UML
 
