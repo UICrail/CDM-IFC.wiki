@@ -13,3 +13,7 @@ Another aspect is the information gathering processes: alignment description und
 # Proposal
 The most appealing solution would be to create a dedicated property pair for linking (RSM) LinearElement with IfcLinearPositioningElement (and conversely), and a sub-property for linking LinearElement with IfcAlignment, which is currently the most relevant case.
 
+For the time being, only the sub-property hasIfcAlignment is defined:
+
+![RSM-IFC adapter](![Topology diagram, 0.7](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/RSM%20Topology.png))
+
