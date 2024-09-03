@@ -15,5 +15,5 @@ The most appealing solution would be to create a dedicated property pair for lin
 
 For the time being, only the sub-property hasIfcAlignment is defined:
 
-![RSM-IFC adapter](![Topology diagram, 0.7](https://github.com/UICrail/SemanticRSM/blob/main/Documentation/Diagrams/RSM%20Topology.png))
+![RSM-IFC adapter](https://github.com/UICrail/SemanticRSM/wiki/Topology/_edit)
 
