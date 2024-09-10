@@ -1,6 +1,6 @@
 Welcome to the CDM-IFC wiki!
 
-Please remember that it is work in progress.
+Please remember that it is work in progress. Contributors are welcome.
 
 # Purpose
 Set up the link between IFC, as a component of the CDM, with other CDM parts.
