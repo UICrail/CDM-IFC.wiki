@@ -12,6 +12,16 @@ According to the GEOBIMM project [[Slo01]](#Slo01), the aim is to ensure:
 
 According to the same source, the challenge (as of 2022) is a practical one, namely the lack of interoperable file formats and suitable tools. To address these issues, GEOBIMM delivered guidelines which we will take inspiration from in the limited context of the FP1 project. Obviously, all proposals derived from these guidelines will have to be reviewed and discussed by bodies dedicated to BIM in order to test them for validity and acceptance. Results obtained before the closure of the Project will be reported here.
 
+## GIS: capabilities and limitations of GeoSPARQL
+### (Geo)SPARQL endpoint capabilities
+
+### Limited 3D
+GeoSPARQL can handle 3D data storage, by means of extended serialization formats: WKT-Z instead of WKT, and GML3 instead of plain GML. Also, 3D geometries can be identified using the property `geo:is3D`.
+
+However, to date, GeoSPARQL spatial functions, such as geof:sfIntersects, only consider 2D projections. Vertically stacked bodies would be identified as intersecting.
+
+Possible workarounds include hybrid software solutions, using PostGIS functions such as `ST_3DIntersects`, or custom GeoSPARQL extensions such as those provided aby Apache JENA.
+
 ## IFC and GIS
 ### Present situation (IFC 4.3 ADD2)
 
