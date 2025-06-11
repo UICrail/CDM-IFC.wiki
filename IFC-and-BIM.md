@@ -1,5 +1,5 @@
 # Main text
-see <sup>[1]</sup>.
+see [1].
 
 # References
 `[1]: title etc.`
