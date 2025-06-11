@@ -22,7 +22,7 @@ However, to date, GeoSPARQL spatial functions, such as geof:sfIntersects, only c
 
 Possible workarounds include hybrid software solutions, using PostGIS functions such as `ST_3DIntersects`, or custom GeoSPARQL extensions such as those provided aby Apache JENA.
 
-True 3D capability are intended to be added to GeoSPARQL 2.0 [[Ogc01]](#Ogc01)
+True 3D capabilities are intended to be added to GeoSPARQL 2.0 [[Ogc01]](#Ogc01)
 
 ## IFC and GIS
 ### Present situation (IFC 4.3 ADD2)
