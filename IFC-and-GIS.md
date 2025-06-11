@@ -22,6 +22,8 @@ However, to date, GeoSPARQL spatial functions, such as geof:sfIntersects, only c
 
 Possible workarounds include hybrid software solutions, using PostGIS functions such as `ST_3DIntersects`, or custom GeoSPARQL extensions such as those provided aby Apache JENA.
 
+True 3D capability are intended to be added to GeoSPARQL 2.0 [[Ogc01]](#Ogc01)
+
 ## IFC and GIS
 ### Present situation (IFC 4.3 ADD2)
 
@@ -36,3 +38,4 @@ The relationship between IFC and GIS is one of the identified subjects on the IF
 # References
 <a id="Slo01"></a>[Slo01]: The IFC file format as a means of integrating BIM and GIS: the case of the management and maintenance of underground networks, Cinzia Slongo & al., in ISPRS Annals of Photogrammetry, Vol. V-4-2022, June 2022, Nice, France
 <a id="Cle01"></a>[Cle01]: [Bridging the gap between geospatial and construction](https://www.gim-international.com/content/article/bridging-the-gap-between-geospatial-and-construction), Christian Clemen, Ana Roxin, published by GIM International, feb. 14, 2020
+<a id=Ögc01"></a>[Ogc01]: https://github.com/opengeospatial/ogc-geosparql/issues/28
