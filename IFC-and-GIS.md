@@ -15,10 +15,11 @@ According to the same source, the challenge (as of 2022) is a practical one, nam
 ## GIS: capabilities and limitations of GeoSPARQL
 ### Versions and announcements
 GeoSPARQL is currently available under version 1.1. Version 2.0 is announced with a list of foreseen features, but no due date [[Ogc02]](#Ogc02).
+
 ### (Geo)SPARQL endpoint capabilities
 
 ### Limited 3D
-GeoSPARQL can handle 3D data storage, by means of extended serialization formats: WKT-Z instead of WKT, and GML3 instead of plain GML. Also, 3D geometries can be identified using the property `geo:is3D`.
+GeoSPARQL can handle 3D data storage by means of extended serialization formats: WKT-Z instead of WKT, and GML3 instead of plain GML. Also, in absence of serialized data, 3D geometries can be earmarked using the property `geo:is3D`.
 
 However, to date, GeoSPARQL spatial functions, such as geof:sfIntersects, only consider 2D projections. Vertically stacked bodies would be identified as intersecting.
 
