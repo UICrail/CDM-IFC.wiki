@@ -1,32 +1,11 @@
 
 
 # Main text
-see [[1]](#ref1).
-bla bla bla
-bla bla bla
-
-bla bla bla
-bla bla bla
-
-bla bla bla
-bla bla bla
-
-bla bla bla
-bla bla bla
-
-
-bla bla bla
-bla bla bla
-
-bla bla bla
-bla bla bla
-
-
-bla bla bla
-bla bla bla
-
-bla bla bla
-bla bla bla
+According to the GEOBIMM project [[1]](#ref1), the aim is to ensure:
+* the appropriate geometric description of the elements;
+* the correct georeferencing;
+* the geospatial semantic and topological interoperability between the two systems;
+* the appropriate definition of the information parameters.
 
 
 
