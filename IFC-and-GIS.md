@@ -1,6 +1,9 @@
+# Problem statement
+In very loose words: in the context of railway infrastructure description and usage, we need to reconcile two representations:
+* large-scale representation of sites, typically using local cartesian coordinates, a domain on which BIM excels;
+* small-scale representation of railway lines, typically using geographic coordinates such as GPS or projections.
 
-
-# Main text
+## GEOBIMM approach
 According to the GEOBIMM project [[1]](#ref1), the aim is to ensure:
 * the appropriate geometric description of the elements;
 * the correct georeferencing;
