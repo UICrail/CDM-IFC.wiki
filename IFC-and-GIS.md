@@ -4,7 +4,7 @@ In very loose words: in the context of railway infrastructure description and us
 * small-scale representation of railway lines, typically using geographic coordinates such as GPS or projections.
 
 ## GEOBIMM approach
-According to the GEOBIMM project [[1]](#ref1), the aim is to ensure:
+According to the GEOBIMM project [[Slo01]](#Slo01), the aim is to ensure:
 * the appropriate geometric description of the elements;
 * the correct georeferencing;
 * the geospatial semantic and topological interoperability between the two systems;
@@ -16,4 +16,4 @@ According to the GEOBIMM project [[1]](#ref1), the aim is to ensure:
 
 
 # References
-<a id="ref1"></a>[1]: The IFC file format as a means of integrating BIM and GIS: the case of the management and maintenance of underground networks, Cinzia Slongo & al., in ISPRS Annals of Photogrammetry, Vol. V-4-2022, June 2022, Nice, France
+<a id="Slo01"></a>[Slo01]: The IFC file format as a means of integrating BIM and GIS: the case of the management and maintenance of underground networks, Cinzia Slongo & al., in ISPRS Annals of Photogrammetry, Vol. V-4-2022, June 2022, Nice, France
