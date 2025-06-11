@@ -25,3 +25,4 @@ The relationship between IFC and GIS is one of the identified subjects on the IF
 
 # References
 <a id="Slo01"></a>[Slo01]: The IFC file format as a means of integrating BIM and GIS: the case of the management and maintenance of underground networks, Cinzia Slongo & al., in ISPRS Annals of Photogrammetry, Vol. V-4-2022, June 2022, Nice, France
+<a id="Cle01"></a>[Cle01]: [Bridging the gap between geospatial and construction](https://www.gim-international.com/content/article/bridging-the-gap-between-geospatial-and-construction), Christian Clemen, Ana Roxin, published by GIM International, feb. 14, 2020
