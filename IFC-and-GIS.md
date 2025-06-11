@@ -22,6 +22,7 @@ GeoSPARQL is currently available under version 1.1. Version 2.0 is announced wit
 GeoSPARQL can handle 3D data storage by means of extended serialization formats: WKT-Z instead of WKT, or GML version 3. Also, in absence of serialized data, 3D geometries can be earmarked using the property `geo:is3D`.
 
 > Note 1: WKT and WKT-Z are OGC standards; about WKT-Z, see OGC 06-103r4. In addition, the WKT format for CRS (Coordinate Reference Systems) is standardized as ISO 19162.
+
 > Note 2: GML3 is an OGC standard, also published as ISO 19136:2007.
 
 However, to date, GeoSPARQL spatial functions, such as geof:sfIntersects, only consider 2D projections. Vertically stacked bodies would be identified as intersecting.
