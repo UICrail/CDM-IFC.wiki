@@ -1,5 +1,5 @@
 # Main text
-see <sup>[1]</sup>.
+see [<sup>[1]</sup>](#ref1).
 
 # References
-[1]: title etc.
+<a id="ref1"></a>[1]: title etc.
