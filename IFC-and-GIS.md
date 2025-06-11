@@ -1,5 +1,7 @@
+
+
 # Main text
-see [<sup>[1]</sup>](#ref1).
+see [[1]](#ref1).
 bla bla bla
 bla bla bla
 
