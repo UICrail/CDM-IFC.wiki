@@ -10,7 +10,7 @@ According to the GEOBIMM project [[Slo01]](#Slo01), the aim is to ensure:
 * the geospatial semantic and topological interoperability between the two systems;
 * the appropriate definition of the information parameters.
 
-According to the same source, the challenge (as of 2022) is a practical one, namely the lack of interoperable file formats and suitable tools.
+According to the same source, the challenge (as of 2022) is a practical one, namely the lack of interoperable file formats and suitable tools. To address these issues, GEOBIMM delivered guidelines which we will take inspiration from in the limited context of the FP1 project. Obviously, all proposals derived from these guidelines will have to be reviewed and discussed by bodies dedicated to BIM in order to test them for validity and acceptance. Results obtained before the closure of the Project will be reported here.
 
 
 
