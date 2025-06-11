@@ -13,6 +13,8 @@ According to the GEOBIMM project [[Slo01]](#Slo01), the aim is to ensure:
 According to the same source, the challenge (as of 2022) is a practical one, namely the lack of interoperable file formats and suitable tools. To address these issues, GEOBIMM delivered guidelines which we will take inspiration from in the limited context of the FP1 project. Obviously, all proposals derived from these guidelines will have to be reviewed and discussed by bodies dedicated to BIM in order to test them for validity and acceptance. Results obtained before the closure of the Project will be reported here.
 
 ## GIS: capabilities and limitations of GeoSPARQL
+### Versions and announcements
+GeoSPARQL is currently available under version 1.1. Version 2.0 is announced with a list of foreseen features, but no due date [[Ogc02]](#Ogc02).
 ### (Geo)SPARQL endpoint capabilities
 
 ### Limited 3D
@@ -39,6 +41,8 @@ The relationship between IFC and GIS is one of the identified subjects on the IF
 <a id="Cle01"></a>[Cle01]: [Bridging the gap between geospatial and construction](https://www.gim-international.com/content/article/bridging-the-gap-between-geospatial-and-construction), Christian Clemen, Ana Roxin, published by GIM International, feb. 14, 2020
 
 <a id="Ogc01"></a>[Ogc01]: https://github.com/opengeospatial/ogc-geosparql/issues/28
+
+<a id="Ogc02"></a>[Ogc02]: https://github.com/opengeospatial/ogc-geosparql/milestone/3
 
 <a id="Slo01"></a>[Slo01]: The IFC file format as a means of integrating BIM and GIS: the case of the management and maintenance of underground networks, Cinzia Slongo & al., in ISPRS Annals of Photogrammetry, Vol. V-4-2022, June 2022, Nice, France
 
