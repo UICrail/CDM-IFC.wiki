@@ -9,6 +9,7 @@ According to the GEOBIMM project [[Slo01]](#Slo01), the aim is to ensure:
 * the correct georeferencing;
 * the geospatial semantic and topological interoperability between the two systems;
 * the appropriate definition of the information parameters.
+According to the same source, the challenge (as of 2022) is a practical one, namely the lack of interoperable file formats and suitable tools.
 
 
 
