@@ -5,6 +5,9 @@ IFC 4.1 and further versions include IfcAlignment and other EXPRESS types closel
 
 It is therefore advisable to use IfcAlignment "as is", in conjunction with other, previously available IFC types relative to linear referencing. Consistency with concepts and data arising from other parts of the CDM is necessary: in particular, GeoSPARQL (used by sRSM, ERA Vocabulary and others) must be considered.
 
+# Adapting IfcAlignment and GeoSPARQL
+## Grassroots approach: considering the serialization of "linestrings" (WKT) or "polylines" (IFC)
+
 # Alternatives
 Other implementations of ISO 19148, or parts thereof, have been examined.
 * the former RTM/RSM positioning package included both coordinate reference systems (CRS) and linear referencing systems (LRS) descriptions. Since the CRS description migrated to GeoSPARQL via a minimal adapter, keeping only the LRS part was not appealing when IFC had to be adopted anyway.
