@@ -11,4 +11,4 @@ It is therefore advisable to use IfcAlignment "as is", in conjunction with other
 
 
 # References
-<a id="Iso01"></a>[Iso01]: ISO 19148:2021, "Geographic information — Linear referencing"
+<a id="Iso01"></a>[Iso01]: [ISO 19148:2021, "Geographic information — Linear referencing"](https://www.iso.org/standard/75105.html)
