@@ -7,6 +7,10 @@ IfcOwl is documented [[here|https://technical.buildingsmart.org/standards/ifc/if
 Provisional version used here, matching IFC 4.3 ADD2, is [available on this website](https://cramonell.github.io/ifc/ifcowl/IFC4X3_ADD2/actual/index-en.html#IfcObjectDefinition_List).
 
 ## Alternatives
+### Other ontologies for BIM
+(about BOT)
+
+### Other technologies: Labeled Property Graph
 In 2023, Zhu Junxiang et al. proposed an alternative representation of IFC classes using a Labeled Property Graph implemented in Neo4J [[Zhu01]](#Zhu01).
 
 # Encountered issues
