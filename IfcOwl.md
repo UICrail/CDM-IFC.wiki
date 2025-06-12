@@ -18,7 +18,7 @@ The announced evolution towards IFC 5 is documented in [the public IFC 5 Github]
 
 For serialization, the goal of IFC 5 is to evolve towards JSON while ensuring a transition from the current STEP format. For the modeling part, UML was evoked as a possible replacement for EXPRESS. The IFC 5 Github does not currently expose works in that field. On the other hand, sample serialized data in the Github identify their type by referring to a bSDD URL. bSDD itself can be seen as a a sort of ontology with ample metadata (definitions, references), while Descriptive Logic aspects such as class hierarchies are textually described but not directly computable.
 
-> Note: EXPRESS functions and restrictions were, from the beginning, excluded from the scope of IfcOwl. Such functions and restrictions cannot generally be expressed in UML class diagrams and would logically require OCL (Object Constraint Language, now a part of UML specifications).
+> Note: IFC makes extensive use of EXPRESS functions and rules. Such extensions and rules were outside scope of IfcOwl in 2017 [[bSI01, sections 2.8 and 2.9]](#bSI01) and are not to be found in later versions. Functions and rules cannot generally be expressed in UML class diagrams and would logically require OCL (Object Constraint Language, now a part of UML specifications). Whether and when they could be implemented as SHACL shapes, complementing a future version of IfcOWL, is an open debate. See also [Issue #44 on the IFC 5 Github](https://github.com/buildingSMART/IFC5-development/issues/44).
 
 In the future, the most likely scenario(s) would be:
 * bSI maintaining IfcOwl in parallel to other formal representations (UML) and Web publication (bSDD), requiring a limited update of the model transformation principles (UML to OWL) and tools.
@@ -30,5 +30,7 @@ Loading IfcOwl 4.3 ADD2 in Protégé reveals 27 unsatisfiable classes (reasoner:
 ## Interfacing IfcOwl with other CDM components
 
 # References
+<a id="bSI01"></a>[bSI01]: buildingSMART final standard: The IfcOWL ontology. Published by buildingSMART International on March 29, 2017.
+
 <a id="Zhu01"></a>[Zhu01]: IFC-graph for facilitating building information access and query, Zhu Junxiang & al., in Automation in Construction 148 (2023) 104778
 
