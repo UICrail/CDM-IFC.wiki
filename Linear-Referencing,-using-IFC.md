@@ -7,6 +7,9 @@ It is therefore advisable to use IfcAlignment "as is", in conjunction with other
 
 # Adapting IfcAlignment and GeoSPARQL
 ## Grassroots approach: considering the serialization of "linestrings" (WKT, GML) or "polylines" (IFC)
+### Differences between WKT Linestring, GML Linestring, IFC Polyline
+<img width="897" alt="image" src="https://github.com/user-attachments/assets/5a22aaf1-b9bd-423c-9b18-92e54e6e0df2" />
+
 
 # Alternatives
 Other implementations of ISO 19148, or parts thereof, have been examined.
