@@ -20,7 +20,7 @@ For serialization, the goal of IFC 5 is to evolve towards JSON while ensuring a 
 
 > Note: IFC makes extensive use of EXPRESS functions and rules. Such functions and rules were outside scope of IfcOwl in 2017 [[bSI01, sections 2.8 and 2.9]](#bSI01) and are not to be found in later versions. Functions and rules cannot generally be expressed in UML class diagrams and would logically require OCL (Object Constraint Language, specified under UML 1.1 ff. since 1997). Whether and when they could be implemented as SHACL shapes, complementing a future version of IfcOWL, is an open debate. See also [Issue #44 on the IFC 5 Github](https://github.com/buildingSMART/IFC5-development/issues/44).
 
-In the future, the most likely scenario(s) would be:
+In the future, the most likely scenario(s) would be (*awaiting confirmation by bSI*):
 * bSI maintaining IfcOwl in parallel to other formal representations (UML) and Web publication (bSDD), requiring a limited update of the model transformation principles (UML to OWL) and tools.
 
 # Encountered issues
