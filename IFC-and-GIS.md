@@ -3,6 +3,9 @@ In the context of railway infrastructure description and usage, we need to recon
 * large-scale representation of sites, typically using local cartesian coordinates, a domain in which BIM excels;
 * small-scale representation of railway lines, typically using geographic coordinates such as GPS coordinates or projected coordinates.
 
+# Standards
+ISO/TR 23262:2021 GIS/BIM interoperability
+
 ## GEOBIMM approach
 According to the GEOBIMM project [[Slo01]](#Slo01), the aim is to ensure:
 * the appropriate geometric description of the elements;
