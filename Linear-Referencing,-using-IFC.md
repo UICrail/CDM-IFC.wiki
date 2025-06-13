@@ -36,8 +36,7 @@ Other implementations of ISO 19148, or parts thereof, have been considered.
 
 >> An RDF/OWL vocabulary to represent SRTI (= Safety-related traffic information) DATEX II profile (according the Commission Delegated Regulation (EU) No 886/2013) within the European LOD-RoadTran18 action "Supporting the cross-border use of Road Traffic Data with Linked Open Data based on DATEX II (LOD-RoadTran18)" (Agreement No: INEA/CEF/ICT/A2018/1803421, Action No: 2018-EU-IA-0088). The vocabulary is used for mapping between DATEX II vers. 3 and LOD formats.
 
-DATEX II inter alia transposes parts of ISO 19148. Again, given the use of IFC, it did not seem useful to add this complex vocabulary for only using its ISO_19148-related parts.
-
+DATEX II inter alia transposes parts of ISO 19148. Again, given the use of IFC, it did not seem useful to add this complex vocabulary for only using its ISO_19148-related parts already provided by IFC.
 
 # References
 <a id="Iso01"></a>[Iso01]: [ISO 19148:2021, "Geographic information — Linear referencing"](https://www.iso.org/standard/75105.html)
