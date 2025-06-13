@@ -7,7 +7,7 @@ It is therefore advisable to use IfcAlignment "as is", in conjunction with other
 
 # Adapting IfcAlignment and GeoSPARQL
 ## Grassroots approach: considering the serialization of "linestrings" (WKT, GML) or "polylines" (IFC)
-### Differences between WKT Linestring, GML Linestring, IFC Polyline
+### Differences between WKT Linestring, GML Linestring, GeoJSON Linestring, and IFC Polyline
 | Aspect                 | WKT LineString                                | GML (Geography Markup Language)                | GeoJSON (RFC 7946)                             | IFC Polyline                                   |
 |------------------------|-----------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
 | **Standard**           | OGC Simple Features                           | OGC (XML-based)                                | OGC RFC 7946                                   | buildingSMART IFC                              |
