@@ -8,7 +8,21 @@ It is therefore advisable to use IfcAlignment "as is", in conjunction with other
 # Adapting IfcAlignment and GeoSPARQL
 ## Grassroots approach: considering the serialization of "linestrings" (WKT, GML) or "polylines" (IFC)
 ### Differences between WKT Linestring, GML Linestring, IFC Polyline
-<img width="897" alt="image" src="https://github.com/user-attachments/assets/5a22aaf1-b9bd-423c-9b18-92e54e6e0df2" />
+| Aspect                 | WKT LineString                                | GML (Geography Markup Language)                | GeoJSON (RFC 7946)                             | IFC Polyline                                   |
+|------------------------|-----------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
+| **Standard**           | OGC Simple Features                           | OGC (XML-based)                                | OGC RFC 7946                                   | buildingSMART IFC                              |
+| **Domain**             | GIS, spatial databases                        | GIS, web mapping, spatial data exchange        | Web, GIS, mobile apps                          | BIM, AEC                                       |
+| **Syntax**             | Text string (e.g., `LINESTRING (x y, ...)`)   | XML (e.g., `<gml:LineString>...`)              | JSON (e.g., `{"type": "LineString", ...}`)     | STEP/EXPRESS (object list)                     |
+| **CRS in geometry**    | Not embedded; specified separately            | Can be embedded via `srsName`                  | Implicit (WGS84/EPSG:4326)                     | Not embedded; defined by project context        |
+| **Supported CRSs**     | Any (geographic, projected, custom)           | Any, explicitly referenced                     | WGS84 (EPSG:4326) only                         | Typically local Cartesian, can be georeferenced |
+| **2D/3D/4D support**   | 2D, 3D (Z), 4D (Z, M)                        | 2D, 3D (via coordinate lists)                  | 2D, 3D (Z)                                     | 2D or 3D (no M value)                          |
+| **Dimensionality**     | Explicit in geometry type (Z, M, ZM)          | Explicit in coordinate list                    | Implicit (coordinates array length)             | Implicit, based on point definitions/context    |
+| **Measures (M)**       | Supported (optional)                          | Not supported                                  | Not supported                                  | Not supported                                  |
+| **Empty geometry**     | Supported (`LINESTRING EMPTY`)                | Supported (`<gml:Null/>`)                      | Not directly supported (omitted/nullable)       | Not supported                                  |
+| **Multi-geometries**   | Supported (e.g., `MULTILINESTRING`)           | Supported (e.g., `<gml:MultiLineString>`)      | Supported (e.g., `MultiLineString`)             | Not directly supported                         |
+| **Transformation**     | Not specified in geometry string              | CRS transformation via `srsName`               | Requires reprojection (WGS84 only)              | Handled via transformation parameters           |
+| **Coordinate Order**   | X, Y [, Z, M]                                 | X, Y [, Z] (depends on CRS)                    | Longitude, Latitude [, Z]                       | Local Cartesian (X, Y, Z)                      |
+
 
 
 # Alternatives
