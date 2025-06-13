@@ -6,7 +6,11 @@ IFC 4.1 and further versions include IfcAlignment and other EXPRESS types closel
 It is therefore advisable to use IfcAlignment "as is", in conjunction with other, previously available IFC types relative to linear referencing. Consistency with concepts and data arising from other parts of the CDM is necessary: in particular, GeoSPARQL (used by sRSM, ERA Vocabulary and others) must be considered.
 
 # Adapting IfcAlignment and GeoSPARQL
+## GeoSPARQL geometry representation
+GeoSPARQL [[Ogc01]](#Ogc01)
+
 ## Grassroots approach: considering the serialization of "linestrings" (WKT, GML) or "polylines" (IFC)
+GeoSPARQL offers two serialization formats, WKT and GML, via two properties of Geometry objects, as
 ### Differences between WKT Linestring, GML Linestring, GeoJSON Linestring, and IFC Polyline
 | Aspect                 | WKT LineString                                | GML (Geography Markup Language)                | GeoJSON (RFC 7946)                             | IFC Polyline                                   |
 |------------------------|-----------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
@@ -37,3 +41,5 @@ DATEX II inter alia transposes parts of ISO 19148. Again, given the use of IFC, 
 
 # References
 <a id="Iso01"></a>[Iso01]: [ISO 19148:2021, "Geographic information — Linear referencing"](https://www.iso.org/standard/75105.html)
+
+<a id="Ogc01"></a>[Ogc01]: [OGC GeoSPARQL 1.1, April 2023](https://docs.ogc.org/is/22-047r1/22-047r1.html)
