@@ -34,7 +34,7 @@ Possible workarounds include hybrid software solutions, using PostGIS functions 
 
 True 3D capabilities are intended to be added to GeoSPARQL 2.0 [[Ogc01]](#Ogc01).
 
-## IFC and GIS
+## GIS information in IFC
 ### Present situation (IFC 4.3 ADD2)
 
 ### IFC 5 perspectives
