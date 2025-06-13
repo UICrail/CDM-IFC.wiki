@@ -3,7 +3,7 @@ While railway tracks are geographical features "in the landscape", the geometry 
 
 Obviously, other spatial distances and angles play important roles, such as lateral position of a vehicle with respect to a platform edge, or vertical distance between the locomotive roof and the contact wire, or carbody inclination with respect to the vertical. Here we limit the discussion to linear coordinates along the travel path.
 
-IFC 4.1 and further versions include IfcAlignment and other EXPRESS types closely following and explicitly referencing ISO_19148 [<super>[Iso01]</super>](#Iso01). In particular, the definition of [IfcAlignment](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcAlignment.htm) results from joint efforts of (inter alia) six railway infrastructure managers in order to represent railway track geometries in the usual, parametric way, by defining a horizontal alignment, a vertical alignment, and a cant alignment, the conjunction of which results in the design geometry of a track centerline and of track rails.
+IFC 4.1 and further versions include IfcAlignment and other EXPRESS types closely following and explicitly referencing ISO_19148 [<super>[Iso01]</super>](#Iso01). In particular, the definition of [IfcAlignment](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcAlignment.htm) results from joint efforts of (inter alia) six railway infrastructure managers in order to represent railway track geometries in the usual, parametric way, by defining a horizontal alignment, a vertical alignment, and a cant alignment, the conjunction of which results in the design geometry of a track centerline and of track rails. IfcAlignment also accepts other geometric representations, e.g. from survey points.
 
 It is therefore advisable to use IfcAlignment "as is", in conjunction with other, previously available IFC types relative to linear referencing. Consistency with concepts and data arising from other parts of the CDM is necessary: in particular, GeoSPARQL (used by sRSM, ERA Vocabulary and others) must be considered.
 
@@ -43,6 +43,8 @@ Other implementations of ISO 19148, or parts thereof, have been considered.
 DATEX II inter alia transposes parts of ISO 19148. Again, given the use of IFC, it did not seem useful to add this complex vocabulary for only using its ISO_19148-related parts already provided by IFC.
 
 # References
+<a id="bsi01"></a>[bsi01]: [IFC 4.3 Addendum 2, published by buildingSMART International, 2024](https://ifc43-docs.standards.buildingsmart.org)
+
 <a id="Iso01"></a>[Iso01]: [ISO 19148:2021, "Geographic information — Linear referencing"](https://www.iso.org/standard/75105.html)
 
 <a id="Ogc01"></a>[Ogc01]: [OGC GeoSPARQL 1.1, April 2023](https://docs.ogc.org/is/22-047r1/22-047r1.html)
