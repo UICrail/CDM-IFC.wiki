@@ -26,7 +26,7 @@ It is therefore advisable to use IfcAlignment "as is", in conjunction with other
 
 
 # Alternatives
-Other implementations of ISO 19148, or parts thereof, have been examined.
+Other implementations of ISO 19148, or parts thereof, have been considered.
 * the former RTM/RSM positioning package included both coordinate reference systems (CRS) and linear referencing systems (LRS) descriptions. Since the CRS description migrated to GeoSPARQL via a minimal adapter, keeping only the LRS part was not appealing when IFC had to be adopted anyway.
 * [DATEX](http://cef.uv.es/lodroadtran18/def/transporte/dtx_srti) is:
 
