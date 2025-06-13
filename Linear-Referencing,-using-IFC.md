@@ -9,7 +9,7 @@ It is therefore advisable to use IfcAlignment "as is", in conjunction with other
 ## GeoSPARQL geometry representation
 GeoSPARQL [[Ogc01]](#Ogc01) provides two geometry datatype properties, geo:asWKT and geo:asGML, using WKT and GML strings.
 
-GeoSPARQL extends WKT encoding by allowing the CRS (Coordinate Reference System) to be explicitly specified as part of the WKT literal [[Ogc01, clause 10.3.3]](#Ogc01). This is achieved by prefixing the WKT string with a CRS URI, separated by a semicolon. For example:
+GeoSPARQL extends WKT encoding by allowing the CRS (Coordinate Reference System) to be explicitly specified as part of the WKT literal [[Ogc01, clause 10.3.3]](#Ogc01). This is achieved by prefixing the WKT string with a CRS URI, separated by a semicolon. For example, this would be a point in WGS84, at longitude = 10 degrees East and latitude = 30 degrees North:
 `<http://www.opengis.net/def/crs/EPSG/0/4326>; POINT(30 10)`. WKT literals without an explicit CRS default to `http://www.opengis.net/def/crs/OGC/1.3/CRS84` (equivalent to WGS84 with longitude-first order).
 
 ## Grassroots approach: serialization of "linestrings" (WKT, GML) a.k.a. "polylines" (IFC)
