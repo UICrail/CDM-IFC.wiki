@@ -12,7 +12,9 @@ It is therefore advisable to use IfcAlignment "as is", in conjunction with other
 GeoSPARQL [[Ogc01]](#Ogc01) provides two geometry datatype properties, geo:asWKT and geo:asGML, using WKT and GML strings.
 
 GeoSPARQL extends WKT encoding by allowing the CRS (Coordinate Reference System) to be explicitly specified as part of the WKT literal [[Ogc01, clause 10.3.3]](#Ogc01). This is achieved by prefixing the WKT string with a CRS URI, separated by a semicolon. For example, this would be a point in WGS84, at longitude = 10 degrees East and latitude = 30 degrees North:
-`<http://www.opengis.net/def/crs/EPSG/0/4326>; POINT(30 10)`. WKT literals without an explicit CRS default to `http://www.opengis.net/def/crs/OGC/1.3/CRS84` (equivalent to WGS84 with longitude-first order).
+`<http://www.opengis.net/def/crs/EPSG/0/4326>; POINT(30 10)`. WKT literals without an explicit CRS default to `http://www.opengis.net/def/crs/OGC/1.3/CRS84` (equivalent to WGS84 with longitude-first order). Apache JENA also supports this WKT extension [[Apa01]](#Apa01).
+
+With this extension, WKT is broadly equivalent to GML. More details are provided below where relevant.
 
 ## Grassroots approach: serialization of "linestrings" (WKT, GML) a.k.a. "polylines" (IFC)
 ### Differences between WKT Linestring, GML Linestring, GeoJSON Linestring, and IFC Polyline
@@ -43,6 +45,8 @@ Other implementations of ISO 19148, or parts thereof, have been considered.
 DATEX II inter alia transposes parts of ISO 19148. Again, given the use of IFC, it did not seem useful to add this complex vocabulary for only using its ISO_19148-related parts already provided by IFC.
 
 # References
+<a id="Apa01"></a>[Apa01]: [Apache JENA Geosparql documentation](https://jena.apache.org/documentation/geosparql/)
+
 <a id="bsi01"></a>[bsi01]: [IFC 4.3 Addendum 2, published by buildingSMART International, 2024](https://ifc43-docs.standards.buildingsmart.org)
 
 <a id="Iso01"></a>[Iso01]: [ISO 19148:2021, "Geographic information — Linear referencing"](https://www.iso.org/standard/75105.html)
