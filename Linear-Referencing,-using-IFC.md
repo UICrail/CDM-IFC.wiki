@@ -7,7 +7,10 @@ It is therefore advisable to use IfcAlignment "as is", in conjunction with other
 
 # Adapting IfcAlignment and GeoSPARQL
 ## GeoSPARQL geometry representation
-GeoSPARQL [[Ogc01]](#Ogc01)
+GeoSPARQL [[Ogc01]](#Ogc01) provides two geometry datatype properties, asWKT and asGML, using WKT and GML strings.
+
+GeoSPARQL extends WKT encoding by allowing the CRS (Coordinate Reference System) to be explicitly specified as part of the WKT literal [[Ogc01, clause 10.3.3]](#Ogc01). This is achieved by prefixing the WKT string with a CRS URI, separated by a semicolon. For example:
+`<http://www.opengis.net/def/crs/EPSG/0/4326>; POINT(30 10)`. WKT literals without an explicit CRS default to `http://www.opengis.net/def/crs/OGC/1.3/CRS84` (equivalent to WGS84 with longitude-first order).
 
 ## Grassroots approach: considering the serialization of "linestrings" (WKT, GML) or "polylines" (IFC)
 GeoSPARQL offers two serialization formats, WKT and GML, via two properties of Geometry objects, as
@@ -17,7 +20,7 @@ GeoSPARQL offers two serialization formats, WKT and GML, via two properties of G
 | **Standard**           | OGC Simple Features                           | OGC (XML-based)                                | OGC RFC 7946                                   | buildingSMART IFC                              |
 | **Domain**             | GIS, spatial databases                        | GIS, web mapping, spatial data exchange        | Web, GIS, mobile apps                          | BIM, AEC                                       |
 | **Syntax**             | Text string (e.g., `LINESTRING (x y, ...)`)   | XML (e.g., `<gml:LineString>...`)              | JSON (e.g., `{"type": "LineString", ...}`)     | STEP/EXPRESS (object list)                     |
-| **CRS in geometry**    | Not embedded; specified separately            | Can be embedded via `srsName`                  | Implicit (WGS84/EPSG:4326)                     | Not embedded; defined by project context        |
+| **CRS in geometry**    | Can be embedded in string (WKT extension by GeoSPARQL), defaults to CRS84 | Can be embedded via `srsName`                  | Implicit (WGS84/EPSG:4326)                     | Not embedded; defined by project context        |
 | **Supported CRSs**     | Any (geographic, projected, custom)           | Any, explicitly referenced                     | WGS84 (EPSG:4326) only                         | Typically local Cartesian, can be georeferenced |
 | **2D, 3D, 4D support**   | 2D, 3D (Z), 4D (Z, M)                        | 2D, 3D (via coordinate lists)                  | 2D, 3D (Z)                                     | 2D, 3D (Z)             |
 | **Dimensionality**     | Explicit in geometry type (Z, M, ZM)          | Explicit in coordinate list                    | Implicit (coordinates array length)             | Implicit, based on point definitions/context    |
