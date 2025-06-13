@@ -19,6 +19,8 @@ GeoSPARQL extends WKT encoding by allowing the CRS (Coordinate Reference System)
 With this extension, WKT is broadly equivalent to GML. More details are provided below where relevant.
 
 ## Grassroots approach: serialization of "linestrings" (WKT, GML) a.k.a. "polylines" (IFC)
+By "grassroots", we mean that we are not trying to deal, in this section, with semantic misalignment between BIM and GIS systems, but only with the representation of elementary data: points in space, lines, etc. About the challenges of semantic misalignment, tolling, etc., see for instance [this publication](https://www.gim-international.com/content/article/bridging-the-gap-between-geospatial-and-construction).
+
 ### Differences between WKT Linestring, GML Linestring, GeoJSON Linestring, and IFC Polyline
 | Aspect                 | WKT LineString                                | GML (Geography Markup Language)                | GeoJSON (RFC 7946)                             | IFC Polyline                                   |
 |------------------------|-----------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
