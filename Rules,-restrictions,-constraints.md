@@ -12,4 +12,5 @@
 | **Formal semantics**           | No                | No                | No                | Yes (description logic)                |
 
 <sup>1</sup> restrictions on xsd datatypes are fully supported by OWL2 Full, DL, and RL profiles.
+
 <sup>2</sup> JSON Schema supports basic dependencies (e.g., `dependencies` keyword) but not value equality constraints without extensions.
