@@ -1,0 +1,14 @@
+# Constraint Feature Comparison: EXPRESS vs. TypeSpec vs. JSON Schema vs. OWL2
+
+| Feature                        | EXPRESS           | JSON Schema       | TypeSpec          | OWL2                                   |
+|--------------------------------|-------------------|-------------------|-------------------|----------------------------------------|
+| **Simple type constraints**    | Yes               | Yes               | Yes               | Yes (via `xsd` datatypes)              |
+| **Multiplicity/cardinality**   | Yes               | Yes               | Yes               | Yes (via `minCardinality`, `maxCardinality`) |
+| **Reference constraints**      | Yes (rich)        | Limited           | Yes (templates)   | Yes (via `owl:ObjectProperty` restrictions) |
+| **Subtype constraints**        | Yes (native)      | Limited           | Partial           | Yes (via `rdfs:subClassOf`, `owl:equivalentClass`) |
+| **Complex business rules**     | Yes (WHERE, assertions) | No          | Partial (decorators) | Yes (via property chains, class expressions) |
+| **Inter-property dependencies**| Yes               | Limited¹          | Partial           | Yes (via `owl:propertyChainAxiom`, `owl:hasValue`) |
+| **Polymorphism**               | Yes (subtypes)    | Limited           | Partial           | Yes (via class unions, intersections)  |
+| **Formal semantics**           | No                | No                | No                | Yes (description logic)                |
+
+¹ JSON Schema supports basic dependencies (e.g., `dependencies` keyword) but not value equality constraints without extensions.
