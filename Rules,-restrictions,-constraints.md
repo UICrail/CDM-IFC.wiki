@@ -34,9 +34,6 @@ While JSON Schema constraints (e.g., `minLength`, `maximum`) can be translated t
 OWL2 reasoners (e.g., Pellet, HermiT) validate consistency of data against ontological rules rather than syntactic correctness. For example:
   * A JSON `"age": -5` fails in JSON Schema via `"minimum": 0`.
   * In OWL2, it violates an `xsd:nonNegativeInteger` range restriction, triggering inconsistency.
-4. Real-World Limitations:
-  * No native JSON support: OWL2 typically operates over RDF/XML, requiring translation for JSON validation.
-  * Undecidability: Complex OWL2 constructs (e.g., universal quantification) may lead to undecidable reasoning scenarios.
 
 ## Constraint feature comparison table
 
