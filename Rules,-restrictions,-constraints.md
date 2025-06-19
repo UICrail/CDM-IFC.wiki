@@ -11,23 +11,20 @@ EXPRESS is a powerful data modeling language, widely used in engineering and man
 
 ## JSON Schema
 JSON Schema is widely used for validating JSON documents. Its constraint capabilities include:
-	•	Simple Types and Multiplicities: JSON Schema can express constraints on simple types (string, number, boolean, etc.) and multiplicities (e.g., `minItems`, `maxItems` for arrays).
-	•	References: JSON Schema allows referencing other schemas using `$ref`. You can base a new schema on a referenced type and further constrain its properties locally (e.g., add a `minimum` to a referenced numeric property). However, JSON Schema does not provide a direct way to constrain the type of the referenced object beyond what is specified in the referenced schema. The referenced schema defines the type, and you can only add further constraints in the referencing schema.
-	•	Subtype Constraints: JSON Schema supports constructs like `oneOf`, `anyOf`, and `allOf` to combine schemas, but does not natively support subtype hierarchies or explicit subtype constraints as in EXPRESS. Advanced polymorphism is possible but less expressive and more verbose than in EXPRESS.
-	•	Limitations: JSON Schema references are typically resolved at the schema level, and constraining the “type” of a referenced object is usually done by referencing a schema that already defines the desired constraints. There are also some known limitations in certain implementations regarding how references are resolved.
+* Simple Types and Multiplicities: JSON Schema can express constraints on simple types (string, number, boolean, etc.) and multiplicities (e.g., `minItems`, `maxItems` for arrays).
+* References: JSON Schema allows referencing other schemas using `$ref`. You can base a new schema on a referenced type and further constrain its properties locally (e.g., add a `minimum` to a referenced numeric property). However, JSON Schema does not provide a direct way to constrain the type of the referenced object beyond what is specified in the referenced schema. The referenced schema defines the type, and you can only add further constraints in the referencing schema.
+* Subtype Constraints: JSON Schema supports constructs like `oneOf`, `anyOf`, and `allOf` to combine schemas, but does not natively support subtype hierarchies or explicit subtype constraints as in EXPRESS. Advanced polymorphism is possible but less expressive and more verbose than in EXPRESS.
+* Limitations: JSON Schema references are typically resolved at the schema level, and constraining the “type” of a referenced object is usually done by referencing a schema that already defines the desired constraints. There are also some known limitations in certain implementations regarding how references are resolved.
 
 ## TypeSpec
 TypeSpec is a newer, code-like schema language designed for describing APIs and data models, with features inspired by TypeScript:
-	•	Simple Types and Multiplicities: TypeSpec supports basic types and allows modeling arrays, optionals, and required properties, similar to JSON Schema.
-	•	References and Extensibility: TypeSpec allows referencing and extending models. You can use templates and the `extends` keyword to impose constraints on template parameters, including restricting them to specific types or models.
-	•	Subtype and Union Constraints: TypeSpec can constrain union types to ensure all variants share a base type, and the `extends` clause can be used to document and enforce such relationships. However, this does not imply subclassing but rather enforces that all union members conform to a base type.
-	•	Decorators and Custom Constraints: TypeSpec uses decorators to add custom constraints and metadata, which can be leveraged by emitters (e.g., to generate JSON Schema or OpenAPI definitions with specific constraints).
-	•	Polymorphism: While TypeSpec can express some polymorphic relationships (especially for API specs), its expressiveness for complex subtype constraints is currently less than EXPRESS but more structured and maintainable than JSON Schema.
-
+* Simple Types and Multiplicities: TypeSpec supports basic types and allows modeling arrays, optionals, and required properties, similar to JSON Schema.
+* References and Extensibility: TypeSpec allows referencing and extending models. You can use templates and the `extends` keyword to impose constraints on template parameters, including restricting them to specific types or models.
+* Subtype and Union Constraints: TypeSpec can constrain union types to ensure all variants share a base type, and the `extends` clause can be used to document and enforce such relationships. However, this does not imply subclassing but rather enforces that all union members conform to a base type.
+* Decorators and Custom Constraints: TypeSpec uses decorators to add custom constraints and metadata, which can be leveraged by emitters (e.g., to generate JSON Schema or OpenAPI definitions with specific constraints).
+* Polymorphism: While TypeSpec can express some polymorphic relationships (especially for API specs), its expressiveness for complex subtype constraints is currently less than EXPRESS but more structured and maintainable than JSON Schema.
 
 ## Constraint Feature Comparison: EXPRESS vs. TypeSpec vs. JSON Schema vs. OWL2
-
-
 
 | Feature                        | EXPRESS           | JSON Schema       | TypeSpec          | OWL2                                   |
 |--------------------------------|-------------------|-------------------|-------------------|----------------------------------------|
