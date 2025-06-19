@@ -2,6 +2,7 @@
 As the page title suggests, this is a confusing subject as terminology differs across modeling frameworks; so do the underlying concepts. Here we limit the comparison to the frameworks known to be used by CDM members, or likely candidates.
 
 # Capabilities of modeling frameworks: terms, meaning, comparison
+
 ## EXPRESS
 
 EXPRESS is a powerful data modeling language, widely used in engineering and manufacturing (notably STEP/ISO 10303 standards). Its constraint capabilities include:
@@ -10,6 +11,7 @@ EXPRESS is a powerful data modeling language, widely used in engineering and man
 * Complex Constraints: EXPRESS supports assertions, WHERE rules, and derived attributes, enabling the expression of complex business rules and inter-entity constraints, far beyond what is possible in most schema languages.
 
 ## JSON Schema
+
 JSON Schema is widely used for validating JSON documents. Its constraint capabilities include:
 * Simple Types and Multiplicities: JSON Schema can express constraints on simple types (string, number, boolean, etc.) and multiplicities (e.g., `minItems`, `maxItems` for arrays).
 * References: JSON Schema allows referencing other schemas using `$ref`. You can base a new schema on a referenced type and further constrain its properties locally (e.g., add a `minimum` to a referenced numeric property). However, JSON Schema does not provide a direct way to constrain the type of the referenced object beyond what is specified in the referenced schema. The referenced schema defines the type, and you can only add further constraints in the referencing schema.
@@ -17,6 +19,7 @@ JSON Schema is widely used for validating JSON documents. Its constraint capabil
 * Limitations: JSON Schema references are typically resolved at the schema level, and constraining the “type” of a referenced object is usually done by referencing a schema that already defines the desired constraints. There are also some known limitations in certain implementations regarding how references are resolved.
 
 ## TypeSpec
+
 TypeSpec is a newer, code-like schema language designed for describing APIs and data models, with features inspired by TypeScript (a superset of JavaScript including static typing):
 * Simple Types and Multiplicities: TypeSpec supports basic types and allows modeling arrays, optionals, and required properties, similar to JSON Schema.
 * References and Extensibility: TypeSpec allows referencing and extending models. You can use templates and the `extends` keyword to impose constraints on template parameters, including restricting them to specific types or models.
