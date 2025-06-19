@@ -17,7 +17,7 @@ JSON Schema is widely used for validating JSON documents. Its constraint capabil
 * Limitations: JSON Schema references are typically resolved at the schema level, and constraining the “type” of a referenced object is usually done by referencing a schema that already defines the desired constraints. There are also some known limitations in certain implementations regarding how references are resolved.
 
 ## TypeSpec
-TypeSpec is a newer, code-like schema language designed for describing APIs and data models, with features inspired by TypeScript:
+TypeSpec is a newer, code-like schema language designed for describing APIs and data models, with features inspired by TypeScript (a superset of JavaScript including static typing):
 * Simple Types and Multiplicities: TypeSpec supports basic types and allows modeling arrays, optionals, and required properties, similar to JSON Schema.
 * References and Extensibility: TypeSpec allows referencing and extending models. You can use templates and the `extends` keyword to impose constraints on template parameters, including restricting them to specific types or models.
 * Subtype and Union Constraints: TypeSpec can constrain union types to ensure all variants share a base type, and the `extends` clause can be used to document and enforce such relationships. However, this does not imply subclassing but rather enforces that all union members conform to a base type.
