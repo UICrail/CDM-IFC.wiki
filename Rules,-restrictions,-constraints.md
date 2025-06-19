@@ -5,9 +5,9 @@ As the page title suggests, this is a confusing subject as terminology differs a
 ## EXPRESS
 
 EXPRESS is a powerful data modeling language, widely used in engineering and manufacturing (notably STEP/ISO 10303 standards). Its constraint capabilities include:
-	•	Simple Types and Multiplicities: EXPRESS supports basic types (INTEGER, REAL, STRING, etc.) and allows specifying multiplicities (e.g., cardinality constraints on sets/lists).
-	•	References and Subtypes: EXPRESS can define entities and relationships, including constraints on referenced entities and their subtypes. It supports subtype constraints, allowing you to restrict which subtypes are valid in a given context. Multiple subtype constraints can be applied to a supertype, and these are additive, allowing fine-grained control over inheritance and references.
-	•	Complex Constraints: EXPRESS supports assertions, WHERE rules, and derived attributes, enabling the expression of complex business rules and inter-entity constraints, far beyond what is possible in most schema languages.
+* Simple Types and Multiplicities: EXPRESS supports basic types (INTEGER, REAL, STRING, etc.) and allows specifying multiplicities (e.g., cardinality constraints on sets/lists).
+* References and Subtypes: EXPRESS can define entities and relationships, including constraints on referenced entities and their subtypes. It supports subtype constraints, allowing you to restrict which subtypes are valid in a given context. Multiple subtype constraints can be applied to a supertype, and these are additive, allowing fine-grained control over inheritance and references.
+* Complex Constraints: EXPRESS supports assertions, WHERE rules, and derived attributes, enabling the expression of complex business rules and inter-entity constraints, far beyond what is possible in most schema languages.
 
 ## JSON Schema
 JSON Schema is widely used for validating JSON documents. Its constraint capabilities include:
