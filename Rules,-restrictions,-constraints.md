@@ -24,7 +24,21 @@ TypeSpec is a newer, code-like schema language designed for describing APIs and 
 * Decorators and Custom Constraints: TypeSpec uses decorators to add custom constraints and metadata, which can be leveraged by emitters (e.g., to generate JSON Schema or OpenAPI definitions with specific constraints).
 * Polymorphism: While TypeSpec can express some polymorphic relationships (especially for API specs), its expressiveness for complex subtype constraints is currently less than EXPRESS but more structured and maintainable than JSON Schema.
 
-## Constraint Feature Comparison: EXPRESS vs. TypeSpec vs. JSON Schema vs. OWL2
+## OWL2 and its profiles
+OWL2 provides the strongest expressiveness for semantic constraints but is fundamentally distinct from data-shaping languages like JSON Schema or TypeSpec.
+1. Ontological Reasoning:
+OWL2 excels at expressing semantic constraints (e.g., “`Parent` is the inverse of `hasChild`”), enabling automated inference of new facts from existing data. This contrasts with JSON Schema’s syntactic validation.
+2. Constraint Mapping Challenges:
+While JSON Schema constraints (e.g., `minLength`, `maximum`) can be translated to OWL2 using datatype facets (e.g., `xsd:minLength`), complex inter-property rules require custom OWL property chains or SWRL rules.
+3. Validation vs. Inference:
+OWL2 reasoners (e.g., Pellet, HermiT) validate consistency of data against ontological rules rather than syntactic correctness. For example:
+* A JSON `"age": -5` fails in JSON Schema via `"minimum": 0`.
+* In OWL2, it violates an `xsd:nonNegativeInteger` range restriction, triggering inconsistency.
+4. Real-World Limitations:
+* No native JSON support: OWL2 typically operates over RDF/XML, requiring translation for JSON validation.
+* Undecidability: Complex OWL2 constructs (e.g., universal quantification) may lead to undecidable reasoning scenarios.
+
+## Constraint feature comparison table
 
 | Feature                        | EXPRESS           | JSON Schema       | TypeSpec          | OWL2                                   |
 |--------------------------------|-------------------|-------------------|-------------------|----------------------------------------|
