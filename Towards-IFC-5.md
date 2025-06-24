@@ -16,7 +16,78 @@ END_ENTITY;
 ```
 ### bSDD
 [bSDD (buildingSMART Data Dictionary)](https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/) is
->buildingSMART’s service for sharing definitions for describing the built environment to help everyone use agreed and consistent terms.
+>buildingSMART’s service for sharing definitions for describing the built environment to help everyone use agreed and consistent terms. bSDD provides access to information relating to other dictionaries, such as Uniclass. Information stored in bSDD can be downloaded as JSON snippets.
+
+The bSDD entry for IfcAlignment is:
+```json
+{
+    "classType": "Class",
+    "referenceCode": "IfcAlignment",
+    "parentClassReference": {
+        "uri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcLinearPositioningElement",
+        "name": "Linear Positioning Element",
+        "code": "IfcLinearPositioningElement"
+    },
+    "hierarchy": [
+        {
+            "level": 1,
+            "name": "Root",
+            "code": "IfcRoot",
+            "uri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoot"
+        },
+        {
+            "level": 2,
+            "name": "Object Definition",
+            "code": "IfcObjectDefinition",
+            "uri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcObjectDefinition"
+        },
+        {
+            "level": 3,
+            "name": "Object",
+            "code": "IfcObject",
+            "uri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcObject"
+        },
+        {
+            "level": 4,
+            "name": "Product",
+            "code": "IfcProduct",
+            "uri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProduct"
+        },
+        {
+            "level": 5,
+            "name": "Positioning Element",
+            "code": "IfcPositioningElement",
+            "uri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPositioningElement"
+        },
+        {
+            "level": 6,
+            "name": "Linear Positioning Element",
+            "code": "IfcLinearPositioningElement",
+            "uri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcLinearPositioningElement"
+        },
+        {
+            "level": 7,
+            "name": "Alignment",
+            "code": "IfcAlignment",
+            "uri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcAlignment"
+        }
+    ],
+    "dictionaryUri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3",
+    "activationDateUtc": "2024-01-12T00:00:00Z",
+    "code": "IfcAlignment",
+    "countriesOfUse": [],
+    "definition": "For the purposes of IFC the English term 'alignment' defines three separate but closely interconnected concepts.",
+    "name": "Alignment",
+    "uri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcAlignment",
+    "replacedObjectCodes": [],
+    "replacingObjectCodes": [],
+    "status": "Active",
+    "subdivisionsOfUse": [],
+    "uid": "f0f46021-4b22-4e3c-9d17-8854d90a4457",
+    "versionDateUtc": "2024-01-12T00:00:00Z"
+}
+```
+
 
 
 ## Rules and Constraints
