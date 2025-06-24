@@ -18,7 +18,7 @@ END_ENTITY;
 [bSDD (buildingSMART Data Dictionary)](https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/) is
 >buildingSMART’s service for sharing definitions for describing the built environment to help everyone use agreed and consistent terms. bSDD provides access to information relating to other dictionaries, such as Uniclass.
 
-Information stored in bSDD can be downloaded as JSON snippets.
+Information stored in bSDD can be downloaded as JSON snippets. Third parties provide the possibility to download the whole bSDD contents in various formats; see for instance [Semantic bSDD by Ontotext](https://bsdd.ontotext.com/).
 
 The bSDD entry for IfcAlignment for instance provides:
 ```json
