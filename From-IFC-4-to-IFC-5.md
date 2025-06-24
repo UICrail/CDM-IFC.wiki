@@ -153,6 +153,7 @@ The schema is under development (as of June 2025). The following snippet is publ
 ```
 (to be continued)
 
+## Significant evolutions in IFC5 Alpha
 At this early stage, we can already identify some significant evolutions compared to IFC4:
 * where IFC4 uses association entities (such as IfcRelNests), which is the equivalent of property reification in OWL, IFC5 would use direct inclusions without predefined semantics (parent-child relation), the meaning of which is provided by the context;
 * in IFC4, object identifiers are the row numbers in the STEP file; IFC5 uses UUIDs instead;
