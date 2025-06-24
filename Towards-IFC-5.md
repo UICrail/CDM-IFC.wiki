@@ -17,9 +17,10 @@ END_ENTITY;
 ### bSDD
 [bSDD (buildingSMART Data Dictionary)](https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/) is
 >buildingSMART’s service for sharing definitions for describing the built environment to help everyone use agreed and consistent terms. bSDD provides access to information relating to other dictionaries, such as Uniclass.
+
 Information stored in bSDD can be downloaded as JSON snippets.
 
-The bSDD entry for IfcAlignment is:
+The bSDD entry for IfcAlignment for instance provides:
 ```json
 {
     "classType": "Class",
