@@ -115,5 +115,41 @@ The schema is under development (as of June 2025). The following snippet is publ
 ```
 (closing brackets omitted)
 
+```json
+    {
+      "path": "2d4f6572-b27c-4870-bf9e-e5811127b85e",
+      "children": {
+        "Axis": "73f71c77-a6cb-54b1-8bcb-8eccdf80cf35",
+        "H1": "a68c1a97-c8af-41f0-bbb1-ec1e38efb8c4",
+        "V1": "859d71aa-e812-48ad-a5c0-4aa05cabf3ba",
+        "C1": "2eebcf4c-03c9-48a2-b9a2-3d87f3cd2649",
+        "StaStation": "f7fa0fb5-8eae-4ca5-affd-d825422f8fc9",
+        "End": "1bed3e86-ecf8-4553-b89d-33a596f1cad9",
+        "Referent_001": "2ef5faa4-6e25-4491-8183-22dad1a43c7a",
+        "Referent_002": "4bf56217-7e6d-43e5-bab9-5fc6b3324840",
+        "Referent_003": "cebe215d-2cd7-4486-8c07-44df6ce38c61",
+        "Referent_004": "c3f68346-9fc2-482f-adaa-a3b36cca9a7d",
+        "Referent_005": "738fafa5-0a56-42a8-b8a0-66496f4ea7c1",
+        "Referent_006": "4a10b33d-c6cb-4fe8-bf45-7f01a476e54c",
+        "Referent_007": "3587a835-0f68-4d98-9021-6792fdbf1c38",
+        "Referent_008": "aa2a04f2-66ed-44bf-9db2-255bb6523fff",
+        "Referent_009": "b49072de-3e21-44f6-bc78-015fd1c8c01f",
+        "Referent_010": "ad35a1b5-8f68-4cbd-9336-861e2ef397b7",
+        "Referent_011": "36fdcb46-4e00-4920-b36c-0c636cc7c12f",
+        "Referent_012": "81fe4ead-e59b-48e3-95f2-3645a3fb6648",
+        "Referent_013": "df0ea44e-c850-4891-8315-16ac3ff2a051",
+        "Referent_014": "fbb4b9a2-3126-45d3-999d-133c194f8afc",
+        "Referent_015": "aced08ae-90fe-4abc-b415-5e59ae5060ef",
+        "Referent_016": "7923cb07-f23e-44d3-9f86-5d58fb2ae9ea",
+        "Referent_017": "c29be2ef-7443-475f-841e-a77200f1b219",
+        "Referent_018": "6e885b02-f7a9-4298-9439-492fb95b1a5e",
+        "Referent_019": "5b1cf5e2-c10a-4fef-aae9-efc301dfe7ed",
+        "Referent_020": "c040c20e-18e6-4f4a-911e-e213fa18806f",
+        "Referent_021": "255aa8b8-9216-4ef5-a921-d78907718e6e",
+        "Route_Indicator_01": "37f90dfa-40f7-40c5-9dbd-8f6b7c289e84",
+        "Route_Indicator_02": "6ac4e64b-1b4e-4e88-827a-6804cb5a6166"
+      }
+
+```
 
 ## Rules and Constraints
