@@ -94,5 +94,26 @@ Thus we see that bSDD:
 * has a scope overlapping with EXPRESS (no types, but additional dictionaries)
 * works as a tree-like taxonomy for EXPRESS entities (with single parents)
 
+### IFC 5 schema
+The schema is under development (as of June 2025). The following snippet is published under bSI's [ifcx.dev GitHub](https://github.com/buildingSMART/ifcx.dev/blob/main/%40standards.buildingsmart.org/ifc/core/ifc%40v5a.ifcx), and used in the [IFC5 dev GitHub](https://github.com/buildingSMART/IFC5-development/tree/main).
+
+```json
+    "bsi::ifc::alignment": {
+      "value": {
+        "dataType": "Object",
+        "objectRestrictions": {
+          "values": {
+            "segments": {
+              "dataType": "Array",
+              "arrayRestrictions": {
+                "value": {
+                  "dataType": "Object",
+                  "objectRestrictions": {
+                    "values": {
+                      "ref": {
+                        "dataType": "String"
+```
+(closing brackets omitted)
+
 
 ## Rules and Constraints
