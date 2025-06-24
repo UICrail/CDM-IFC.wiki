@@ -156,7 +156,7 @@ The schema is under development (as of June 2025). The following snippet is publ
 ## Significant evolutions in IFC5 Alpha
 At this early stage, we can already identify some significant evolutions compared to IFC4:
 * where IFC4 uses association entities (such as IfcRelNests), which is the equivalent of property reification in OWL, IFC5 would use direct inclusions without predefined semantics (parent-child relation), the meaning of which is provided by the context;
-* in IFC4, object identifiers are the row numbers in the STEP file; IFC5 uses UUIDs instead;
+* in IFC4, object identifiers are the row numbers in the STEP file; IFC5 uses UUIDs instead, "path" denoting the key to the parent object;
 * in IFC4, each row in the STEP serialization provides complete information about an object, including the values of its attributes, complemented by some general information (e.g. base coordinate reference system) applying to the whole STEP file; in IFC5, data about any object can be scattered in several files, the UUID values being the basis for reconciling the information;
 * in IFC4, types and entity definitions (in EXPRESS) are strictly separated from their instances (STEP files); in IFC5, any object X can be referred to by any other object by means of the key-value pair "inherits":<UUID of Y>, in which case X acts as a type. This inheritance can be propagated recursively.
 
