@@ -6,7 +6,7 @@ The IFC5 scheme is expressed in TypeSpec (IFC4: EXPRESS). Serialisation uses JSO
 ## Semantics, with examples
 In IFC4, the semantics are encoded by the EXPRESS schema, the bSDD repository, and IFC documentation
 ### EXPRESS schema
-* Types (simple types, enumerations...)
+* Types (simple types, enumerations...); IFC 4.3 ADD2 has 436 such types;
 * Entities (roughly equivalent to UML or OWL classes), e.g.
 ```express
 ENTITY IfcAlignment
@@ -90,6 +90,9 @@ The bSDD entry for IfcAlignment for instance provides:
 }
 ```
 
+Thus we see that bSDD:
+* has a scope overlapping with EXPRESS (no types, but additional dictionaries)
+* works as a tree-like taxonomy for EXPRESS entities (with single parents)
 
 
 ## Rules and Constraints
