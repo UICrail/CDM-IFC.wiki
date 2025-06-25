@@ -169,9 +169,30 @@ The evolutions listed above do not compromize the generation of matching IfcOWL 
 * the adoption of UUIDs gets IFC5 closer to ontologies; UUIDs however do not provide discoverability as URIs would do;
 * the "inherits" functionality can also be provided in OWL with some precautions, see below.
 
-## IFC5 "inherits" in OWL
-OWL (Full) allows to treat any resource as both an individual and a class. Example: an eagle (individual) is a Bird (class), these two birds in the cage (two individuals of class Bird) are Eagles (class, subclass of Bird).
+## IFC5 "inherits" expressed in OWL
+OWL allows to treat any resource as both an individual and a class, a feature known as "punning". Example: an eagle (individual) is a Bird (class), these two birds in the cage (two individuals of class Bird) are Eagles (class, subclass of Bird). OWL allows to use the same URI for denoting both the class and the individual, but these are treated separately: if the individual eagle is assigned the color "red", this has no effect on the eagle class nor on the individuals of that class - they will not be "red".
 
+Going back to IFC-inspired examples, if you assign the property "material"= "wood" to a particular window individual and want all other individuals to also be wooden, the proper OWL construct is to create another class with a restriction:
+
+```turtle
+:Window a owl:Class .
+:Wooden_window rdfs:subClassOf :Window, [
+  a owl:Restriction ;
+  owl:onProperty :material ;
+  owl:hasValue "wood"
+] .
+```
+
+OWL imposes the explicit declaration of a subclass, but otherwise provides the same cloning capabilities as IFC5 "inherits". Unlike IFC5 that requires bespoke code to interpret the effects of "inherits", this OWL restriction is a standard OWL feature that will be interpreted by any reasoner (inference engine). owl:hasValue is available for the OWL DL and OWL RL profiles. Due to possible limitations of some reasoners, it is recommended to use the alternative, equivalent syntax:
+
+```turtle
+:Window a owl:Class .
+:Wooden_window rdfs:subClassOf :Window, [
+  a owl:Restriction ;
+  owl:onProperty :material ;
+  owl:someValuesFrom [owl:oneOf ("wood")]
+] .
+```
 
 
 
