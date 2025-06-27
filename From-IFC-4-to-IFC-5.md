@@ -3,6 +3,26 @@ IFC5 (as of June 2024) is published by buildingSMART International under [the IF
 # Main features
 ## Schemes
 The IFC5 scheme is expressed in TypeSpec (IFC4: EXPRESS). Serialisation uses JSON (IFC4: STEP). The JSON schema against which the JSON files can be checked is generated from the TypeSpec scheme.
+## Metamodel
+The IFC5 metamodel is expressed in the TypeSpec file currently located at IFC5-development/schema/ifcx.tsp.
+
+IFC5 data are fundamentally represented as graphs, the node structure being:
+```typespec
+model IfcxNode {
+    path: path;
+    children?: Record<string | null>;
+    inherits?: Record<string | null>;
+    attributes?: Record<unknown>;
+}
+```
+Here, path is a regular expression defined by:
+```typespec
+@pattern("</[A-Za-z0-9_/.:]+>")
+```
+This pattern is compatible with UUIDs (currently used by IFC5) but not with URIs such as `<https://w3id.org/ifc/IFC4X3_ADD2#isNestedBy_IfcObjectDefinition>`. At the very least, 
+> note: the angle brackets are not part of the URI; they are the RDF convention for delimiting URIs. While the RFC3986 pattern specification for URIs is complex and not expressible in a single regular expression, hyphens `-` and fragment identifiers `#` are most common, and these are not allowed by the path regex.
+
+
 ## Semantics, with examples
 In IFC4, the semantics are encoded by the EXPRESS schema, the bSDD repository, and IFC documentation
 ### EXPRESS schema
