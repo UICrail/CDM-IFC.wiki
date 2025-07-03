@@ -18,34 +18,7 @@ First of all, there is no term for "track" in IFC, which is a sound design choic
 The nearest concepts, in IFC, are:
 * IfcTrackElement: "A track element is a built element used specifically in the track domain in railway"
   * subclass of IfcBuiltElement, IfcElement, IfcProduct; being an IfcProduct, it accepts geometric representations;
-  * with enumerated subtypes: <pre><code class="language-express hljs">
-TYPE IfcTrackElementTypeEnum = ENUMERATION OF
---
-
-
-</code></pre><pre><code class="language-express hljs"><span class="hljs-section">END_TYPE</span>;</code></pre>TYPE [IfcTrackElementTypeEnum](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcTrackElementTypeEnum.htm) = ENUMERATION OF
-
-	(BLOCKINGDEVICE
-
-	,DERAILER
-
-	,FROG
-
-	,HALF_SET_OF_BLADES
-
-	,SLEEPER
-
-	,SPEEDREGULATOR
-
-	,TRACKENDOFALIGNMENT
-
-	,VEHICLESTOP
-
-	,USERDEFINED
-
-	,NOTDEFINED);
-
-END_TYPE;
+  * with enumerated subtypes: BLOCKINGDEVICE, DERAILER, FROG, HALF_SET_OF_BLADES, SLEEPER, SPEEDREGULATOR, TRACKENDOFALIGNMENT, VEHICLESTOP, USERDEFINED, NOTDEFINED.
 
 : In IFC 4.3.2.0, there is no semantic link telling "this alignment is the centerline of that track". Both "a track" and "an alignment" are of type IfcProduct, and each may have its own representation.
 
