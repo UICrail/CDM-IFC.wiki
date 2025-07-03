@@ -10,6 +10,52 @@ Currently, topology is illustrated by **RSM** with, essentially, linear elements
 The proposed linking of IfcAlignment with other CDM model elements is further described in [[this page|Linking IFC into the CDM]].
 
 # Track alignment in IFC
+## IFC Concepts and their relations
+The title "track alignment" would be roughly understood by domain experts (tracks have an alignment that can be described by horizontal alignment etc.), but the design philosophy of IFC 4.3 ADD2 (IFC 4.3.2.0) is different.
+
+First of all, there is no term for "track" in IFC, which is a sound design choice as "track" is quite polysemic.
+
+The nearest concepts, in IFC, are:
+* IfcTrackElement: "A track element is a built element used specifically in the track domain in railway"
+  * subclass of IfcBuiltElement, IfcElement, IfcProduct; being an IfcProduct, it accepts geometric representations;
+  * with enumerated subtypes: <pre><code class="language-express hljs">
+TYPE IfcTrackElementTypeEnum = ENUMERATION OF
+--
+
+
+</code></pre><pre><code class="language-express hljs"><span class="hljs-section">END_TYPE</span>;</code></pre>TYPE [IfcTrackElementTypeEnum](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcTrackElementTypeEnum.htm) = ENUMERATION OF
+
+	(BLOCKINGDEVICE
+
+	,DERAILER
+
+	,FROG
+
+	,HALF_SET_OF_BLADES
+
+	,SLEEPER
+
+	,SPEEDREGULATOR
+
+	,TRACKENDOFALIGNMENT
+
+	,VEHICLESTOP
+
+	,USERDEFINED
+
+	,NOTDEFINED);
+
+END_TYPE;
+
+: In IFC 4.3.2.0, there is no semantic link telling "this alignment is the centerline of that track". Both "a track" and "an alignment" are of type IfcProduct, and each may have its own representation.
+
+IFC 4.3.2.0 does not provide any pre-defined property assigning an alignment to a track, reflecting the semantics above. In IFC, a track is an IfcBuiltSystem and is not expected to "have" a representation, 
+
+Specifically, a track (instance of IfcTrackElement) is an IfcProduct, and an alignment is another IfcProduct. 
+
+
+
+## Alignment representation
 The representation of track alignment (curves, slopes, cant variations) is an essential part of the IFC Rail project, and is now published as part of IFC 4.3 ADD2. It is a kind of "parametric geometry", where 3D curves in space are represented via their horizontal projection (`IfcAlignmentHorizontal`) and vertical projection (`IfcAlignmentVertical`). See the [IfcAlignment documentation](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcAlignment.htm).
 
 In addition, since railroad tracks (or roads...) are "ribbons" rather than infinitely thin lines in space, `IfcCant` will provide the corresponding "twist" information.
