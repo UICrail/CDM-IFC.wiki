@@ -10,15 +10,24 @@ Currently, topology is illustrated by **RSM** with, essentially, linear elements
 The proposed linking of IfcAlignment with other CDM model elements is further described in [[this page|Linking IFC into the CDM]].
 
 # Track alignment in IFC
-## IFC Concepts and their relations
-The title "track alignment" would be roughly understood by domain experts (tracks have an alignment that can be described by horizontal alignment etc.), but the design philosophy of IFC 4.3 ADD2 (IFC 4.3.2.0) is different.
+## Relevant IFC Concepts
+The title "track alignment" would be roughly understood by domain experts ("tracks have an alignment that can be described by horizontal alignment" etc.), but the design principles of IFC 4.3 ADD2 (IFC 4.3.2.0) are different.
 
-First of all, there is no term for "track" in IFC, which is a sound design choice as "track" is quite polysemic.
+First of all, there is no special entity for "track" in IFC, which is a sound design choice as "track" is quite polysemic.
 
 The nearest concepts, in IFC, are:
+
+* Ifc_BuiltSystem: with no subtypes but a type enumeration that includes:
+  * RAILWAYLINE: "A set of functional tracks with explicit terminals. It is usually composed of a set of tracks with continuous track parts and alignments."
+  * RAILWAYTRACK: "Railway track system. It is usually composed of continuous sequences of track parts and alignments."
+* Pset_BuiltSystemRailwayTrack: a property set composed of properties track ID, track track number, track usage, track characteristic, i.e. related to both the physical track (including accessories such as third rail) and its operational use.
+
 * IfcTrackElement: "A track element is a built element used specifically in the track domain in railway"
   * subclass of IfcBuiltElement, IfcElement, IfcProduct; being an IfcProduct, it accepts geometric representations;
   * with enumerated subtypes: BLOCKINGDEVICE, DERAILER, FROG, HALF_SET_OF_BLADES, SLEEPER, SPEEDREGULATOR, TRACKENDOFALIGNMENT, VEHICLESTOP, USERDEFINED, NOTDEFINED.
+
+## Relationships between IFC concepts
+
 
 : In IFC 4.3.2.0, there is no semantic link telling "this alignment is the centerline of that track". Both "a track" and "an alignment" are of type IfcProduct, and each may have its own representation.
 
