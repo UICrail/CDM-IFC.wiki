@@ -23,18 +23,24 @@ The nearest concepts, in IFC, are:
 * Pset_BuiltSystemRailwayTrack: a property set composed of properties track ID, track track number, track usage, track characteristic, i.e. related to both the physical track (including accessories such as third rail) and its operational use.
 
 * IfcTrackElement: "A track element is a built element used specifically in the track domain in railway"
-  * subclass of IfcBuiltElement, IfcElement, IfcProduct; being an IfcProduct, it accepts geometric representations;
+  * subtype of IfcBuiltElement < IfcElement < IfcProduct; being a subtype of IfcProduct, it accepts geometric representations;
   * with enumerated subtypes: BLOCKINGDEVICE, DERAILER, FROG, HALF_SET_OF_BLADES, SLEEPER, SPEEDREGULATOR, TRACKENDOFALIGNMENT, VEHICLESTOP, USERDEFINED, NOTDEFINED.
 
 ## Relationships between IFC concepts
+### Track system and its elements
 
 
-: In IFC 4.3.2.0, there is no semantic link telling "this alignment is the centerline of that track". Both "a track" and "an alignment" are of type IfcProduct, and each may have its own representation.
 
-IFC 4.3.2.0 does not provide any pre-defined property assigning an alignment to a track, reflecting the semantics above. In IFC, a track is an IfcBuiltSystem and is not expected to "have" a representation, 
+In IFC 4.3.2.0, there is no explicit link telling "this alignment is the centerline of that track":
+* IFC distinguishes "Track" (an IfcBuiltSystem of lexical type RAILWAYTRACK) from "Track element";
+* a track element (instance of IfcTrackElement) is an IfcProduct; by definition it may be associated with a representation;
+* an alignment is also an IfcProduct; it may be associated with a representation;
+1. Both "a track" and "an alignment" are of type IfcProduct, and **each may have its own representation**.
+2. IFC 4.3.2.0 does not provide any pre-defined property assigning an alignment to a track (or conversely), reflecting the semantics above. In IFC, a track is an IfcBuiltSystem and is not expected to "have" a representation, 
 
-Specifically, a track (instance of IfcTrackElement) is an IfcProduct, and an alignment is another IfcProduct. 
-
+ 
+IfcRepresentation is an abstract class defined as:
+> Definition from ISO 10303-43: A representation is a collection of one or more representation items that are related in a specified representation context. The relationship of representation item to representation context is the basis for distinguishing which representation item entities are related. A representation item can be related to a representation context directly, when it occurs as an element is a representation, or indirectly, when it is referenced through any number of intervening entities, each of type representation item.
 
 
 ## Alignment representation
