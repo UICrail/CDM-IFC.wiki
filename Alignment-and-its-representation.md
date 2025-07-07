@@ -25,7 +25,7 @@ The nearest concepts, in IFC, are:
 * IfcTrackElement: "A track element is a built element used specifically in the track domain in railway"
   * subtype of IfcBuiltElement < IfcElement < IfcProduct;
   * being a subtype of IfcProduct, it accepts geometric representations; we quote:
-  > The [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) is an abstract representation of any object that relates to a geometric or spatial context. An [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) occurs at a specific location in space if it has a geometric representation assigned.
+    > The [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) is an abstract representation of any object that relates to a geometric or spatial context. An [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) occurs at a specific location in space if it has a geometric representation assigned.
   * with enumerated subtypes: BLOCKINGDEVICE, DERAILER, FROG, HALF_SET_OF_BLADES, SLEEPER, SPEEDREGULATOR, TRACKENDOFALIGNMENT, VEHICLESTOP, USERDEFINED, NOTDEFINED.
 
 ## Relationships between IFC concepts
