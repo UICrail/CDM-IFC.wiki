@@ -26,11 +26,13 @@ The nearest concepts, in IFC, are:
   * subtype of IfcBuiltElement < IfcElement < IfcProduct;
   * being a subtype of IfcProduct, it accepts geometric representations; we quote:
     > The [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) is an abstract representation of any object that relates to a geometric or spatial context. An [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) occurs at a specific location in space if it has a geometric representation assigned.
-  * with enumerated subtypes: BLOCKINGDEVICE, DERAILER, FROG, HALF_SET_OF_BLADES, SLEEPER, SPEEDREGULATOR, TRACKENDOFALIGNMENT, VEHICLESTOP, USERDEFINED, NOTDEFINED.
+  * IfcTrackElement in turn has enumerated, pre-defined types: BLOCKINGDEVICE, DERAILER, FROG, HALF_SET_OF_BLADES, SLEEPER, SPEEDREGULATOR, TRACKENDOFALIGNMENT, VEHICLESTOP, USERDEFINED, NOTDEFINED.
 
 ## Relationships between IFC concepts
 ### Track system and its elements
-In IFC, a "Railway Track" is an Ifc BuiltSystem, hence a subclass of IfcGroup. An IfcGroup is a container with **no pre-defined contents**; its content is identified via an instance of IfcRelAssignsToGroup (an "association class" in UML parlance, or "association table"in RDBMS talk).
+In IFC, a "Railway Track" is an Ifc BuiltSystem, hence a subclass of IfcGroup. An IfcGroup is a container with **no pre-defined contents**; its content is identified via an instance of IfcRelAssignsToGroup (an "association class" in UML parlance, or "association table"in RDBMS talk). The contents of an IfcGroup must be of type IfcObject, an abstract type quite up in the IFC type hierarchy; we quote:
+> An [IfcObject](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcObject.htm) is the generalization of any semantically treated thing or process. Objects are things as they appear - i.e. occurrences.
+> Examples of [IfcObject](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcObject.htm) include physically tangible items such as wall, beam or covering, physically existing items such as spaces, or conceptual items such as grids or virtual boundaries. It also stands for processes such as work tasks, for controls such as cost items, or for actors such as persons involved in the design process.
 * a "Railway Track" being a group and possibly containing abstract things (such as annotations) has no (geometric) representation in the sense of IFC. Its elements may have a representation though, if these are of type IfcProduct.
 
 * a track element (instance of IfcTrackElement) is an IfcProduct; by definition it may be associated with a representation;
