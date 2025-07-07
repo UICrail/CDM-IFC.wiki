@@ -28,20 +28,22 @@ The nearest concepts, in IFC, are:
 
 ## Relationships between IFC concepts
 ### Track system and its elements
-
+* IFC distinguishes "Railway Track" (an IfcBuiltSystem of predefined type RAILWAYTRACK) from "Track element";
+* an IfcGroup is a container with no pre-defined contents; its content is identified via an instance of IfcRelAssignsToGroup (an "association class" in UML parlance, or "association table"in RDBMS talk).
+* a "Railway Track" being a group and possibly containing abstract things (such as annotations) has no (geometric) representation in the sense of IFC. Its elements may have a representation though, if these are of type IfcProduct.
+> The [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) is an abstract representation of any object that relates to a geometric or spatial context. An [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) occurs at a specific location in space if it has a geometric representation assigned.
+* a track element (instance of IfcTrackElement) is an IfcProduct; by definition it may be associated with a representation;
 
 
 In IFC 4.3.2.0, there is no explicit link telling "this alignment is the centerline of that track":
-* IFC distinguishes "Track" (an IfcBuiltSystem of lexical type RAILWAYTRACK) from "Track element";
-* a track element (instance of IfcTrackElement) is an IfcProduct; by definition it may be associated with a representation;
+
 * an alignment is also an IfcProduct; it may be associated with a representation;
 1. Both "a track" and "an alignment" are of type IfcProduct, and **each may have its own representation**.
 2. IFC 4.3.2.0 does not provide any pre-defined property assigning an alignment to a track (or conversely), reflecting the semantics above. In IFC, a track is an IfcBuiltSystem and is not expected to "have" a representation, 
 
  
-IfcRepresentation is an abstract class defined as:
+IfcRepresentation is an abstract class defined as follows:
 > Definition from ISO 10303-43: A representation is a collection of one or more representation items that are related in a specified representation context. The relationship of representation item to representation context is the basis for distinguishing which representation item entities are related. A representation item can be related to a representation context directly, when it occurs as an element is a representation, or indirectly, when it is referenced through any number of intervening entities, each of type representation item.
-
 
 ## Alignment representation
 The representation of track alignment (curves, slopes, cant variations) is an essential part of the IFC Rail project, and is now published as part of IFC 4.3 ADD2. It is a kind of "parametric geometry", where 3D curves in space are represented via their horizontal projection (`IfcAlignmentHorizontal`) and vertical projection (`IfcAlignmentVertical`). See the [IfcAlignment documentation](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcAlignment.htm).
