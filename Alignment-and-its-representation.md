@@ -17,21 +17,22 @@ First of all, there is no special entity for "track" in IFC, which is a sound de
 
 The nearest concepts, in IFC, are:
 
-* Ifc_BuiltSystem: with no subtypes but a type enumeration that includes:
+* Ifc_BuiltSystem: with no subtypes but enumerated, pre-defined types that include:
   * RAILWAYLINE: "A set of functional tracks with explicit terminals. It is usually composed of a set of tracks with continuous track parts and alignments."
   * RAILWAYTRACK: "Railway track system. It is usually composed of continuous sequences of track parts and alignments."
 * Pset_BuiltSystemRailwayTrack: a property set composed of properties track ID, track track number, track usage, track characteristic, i.e. related to both the physical track (including accessories such as third rail) and its operational use.
 
 * IfcTrackElement: "A track element is a built element used specifically in the track domain in railway"
-  * subtype of IfcBuiltElement < IfcElement < IfcProduct; being a subtype of IfcProduct, it accepts geometric representations;
+  * subtype of IfcBuiltElement < IfcElement < IfcProduct;
+  * being a subtype of IfcProduct, it accepts geometric representations; we quote:
+  > The [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) is an abstract representation of any object that relates to a geometric or spatial context. An [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) occurs at a specific location in space if it has a geometric representation assigned.
   * with enumerated subtypes: BLOCKINGDEVICE, DERAILER, FROG, HALF_SET_OF_BLADES, SLEEPER, SPEEDREGULATOR, TRACKENDOFALIGNMENT, VEHICLESTOP, USERDEFINED, NOTDEFINED.
 
 ## Relationships between IFC concepts
 ### Track system and its elements
-* IFC distinguishes "Railway Track" (an IfcBuiltSystem of predefined type RAILWAYTRACK) from "Track element";
-* an IfcGroup is a container with no pre-defined contents; its content is identified via an instance of IfcRelAssignsToGroup (an "association class" in UML parlance, or "association table"in RDBMS talk).
+In IFC, a "Railway Track" is an Ifc BuiltSystem, hence a subclass of IfcGroup. An IfcGroup is a container with **no pre-defined contents**; its content is identified via an instance of IfcRelAssignsToGroup (an "association class" in UML parlance, or "association table"in RDBMS talk).
 * a "Railway Track" being a group and possibly containing abstract things (such as annotations) has no (geometric) representation in the sense of IFC. Its elements may have a representation though, if these are of type IfcProduct.
-> The [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) is an abstract representation of any object that relates to a geometric or spatial context. An [IfcProduct](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProduct.htm) occurs at a specific location in space if it has a geometric representation assigned.
+
 * a track element (instance of IfcTrackElement) is an IfcProduct; by definition it may be associated with a representation;
 
 
