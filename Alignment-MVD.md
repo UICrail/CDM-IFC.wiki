@@ -1,4 +1,16 @@
+# Purpose
+
 The Alignment MVD (Model View Definition) is currently documented in the Ifc4.3 spec, and under approval.
+
+In IFC, MVDs are conventions detailing which parts of the IFC Schema are expected to be used in a particular context. They are part of the IFC standard. MVDs are not supposed to re-interpret the concepts defined in the IFC Schema.
+
+MVD are delivered in different formats (see source (2) below). In the case of IfcAlignment, the draft MVD is integrated in the online documentation if IFC4X3 (see source (1)).
+
+For the purposes of the CDM development:
+* some parts of IFC schema integrated into the Alignment MVD are not relevant (e.g. list of materials: we focus on design rather than construction).
+* other parts of the IFC schema are relevant but overlap with other CDM components that are given priority in the context of the current Project. It is not part of the Project to arbitrate and eliminate overlaps, since such elimination can only be a long-term goal for CDM governance.
+
+_Note: eliminating overlaps between models is not necessary and might even not be recommendable - this is definitely a subject to be further investigated in the course of governance discussions. Our current Project focus is semantic alignment and safe transformations between models, using adapters (light interfaces) rather then eliminating anything, which is the reasonable and indispensable short-term option._
 
 # Sources
 
