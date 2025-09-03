@@ -1,0 +1,27 @@
+NOTE: This file is no longer up-to-date. See CDM-IFC Wiki.
+
+The Alignment MVD (Model View Definition) is currently documented in the Ifc4.3 spec, and under approval.
+
+# Sources
+
+See following bSI sources:
+1. [The MVD documentation](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/concepts/content.html)
+2. [The "MVD database"](https://technical.buildingsmart.org/standards/ifc/mvd/mvd-database/)
+
+# Contents
+
+| Feature | Short description | Status | Comments |
+| ---- | ---- | ---- | ---- |
+| Alignment grouping | IfcAlignment grouped into IfcGroup | used (TODO: provide examples) |
+| Component to distribution system | (another reified grouping) | replaced | replaced by sRSM topology, which is very close but railway-specific |
+| Port to distribution system | (another reified grouping) | replaced | sRSM topology has its own "ports" |
+| SurveyElements grouping | The assignment of survey annotations, such as point and lines, to a group. The template can be used when the order of the elements is irrelevant, for example for point clouds or collections of survey string lines. For ordered list of survey elements, use the Survey Elements Nesting template. | not used |  |
+| Group assignment | The Group Assignment establishes an arbitrary collection of objects within a group. The grouping relationship does not apply any other meaning then grouping objects under some aspect. It is non-hierarchical, that is objects can be grouped into different logical groups, and it does not interfere with other relationship concepts, such as ObjectAggregation. | ? | |
+| Classification association | The concept Classification Association describes how objects and object types can be further described by associating references to external sources of information. | not used | |
+| Material association | Any product or product type can have associated materials indicating the physical composition of an object. | not used | |
+| Object predefined type | Many object occurrences have an attribute named PredefinedType being a specific enumeration. | used | (TODO: provide examples) |
+| Object user identity | An object may be labeled for human identification where the Name may indicate a well-known identifier. | not used | RDF identifiers, labels (human-readable), comments provide equivalent functionality |
+| Revision control | While objects may reflect a final state, they may also be continually revised over the course of a project lifecycle and reflect transient state. For scenarios of multiple users making updates to the same information, there is a concept of local copies of information based upon a shared repository supporting multiple users. Such shared repository is often referred to as a model server. A model server is similar in concept to a document revision server, but is able to identify changes declared on a per-object basis rather than inferring changes from differences in text. A model server has a concept of revisions on a per-project basis, where each revision consists of a set of changes to contained objects by a particular user at a particular time. | replaced | RDF/OWL offers two basic possibilities: using temporal objects, and using timestamps to annotate properties. In the particular case of observations, specifications, or predictions, the SSN model is the preferred presentation. Concerning provenance of information, the provenance ontology (PROV-O) is generally used. In both cases, an adapter and transformation rules could be envisaged. |
+| Software Identity | IfcRoot has a GlobalId attribute, of type IfcGloballyUniqueId (a GUID; a 128-bit number) | replaced | RDF/OWL uses URIs. Introducing a GUID property for backward IFC compatibility can of course be envisaged (1) |
+
+(1) Note that URIs and GUIDs behave similarly: while each "object in the world" will be assigned at most one URI resp. one GUID in a particular application or database, and two distinct objects in the same application or database will get distinct URIs resp. GUIDs, one cannot assume that these URIs or GUIDs are unique for a given "object in the world" (no "unique name assumption"). Precautions may and should be taken to avoid multiple naming, for practical reasons. In RDF/OWL, property owl:sameAs expressed the fact that two URIs relate to the same object.
