@@ -20,6 +20,8 @@ See following bSI sources:
 
 # Contents
 
+The list of features follows source (1).
+
 | Feature | Short description | Status | Comments |
 | ---- | ---- | ---- | ---- |
 | Alignment grouping | IfcAlignment grouped into IfcGroup | used (TODO: provide examples) |
