@@ -1,5 +1,3 @@
-NOTE: This file is no longer up-to-date. See CDM-IFC Wiki.
-
 The Alignment MVD (Model View Definition) is currently documented in the Ifc4.3 spec, and under approval.
 
 # Sources
