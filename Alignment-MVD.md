@@ -39,12 +39,15 @@ The list of features follows source (1). The section numbers in brackets reflect
 | ---- | ---- | ---- | ---- |
 | Classification association | The concept Classification Association describes how objects and object types can be further described by associating references to external sources of information. | not used | |
 | Material association | Any product or product type can have associated materials indicating the physical composition of an object. | not used | |
+
+## Object attributes (4.1.3)
+
+| Feature | Short description | Status | Comments |
+| ---- | ---- | ---- | ---- |
 | Object predefined type | Many object occurrences have an attribute named PredefinedType being a specific enumeration. | used | (TODO: provide examples) |
 | Object user identity | An object may be labeled for human identification where the Name may indicate a well-known identifier. | not used | RDF identifiers, labels (human-readable), comments provide equivalent functionality |
 | Revision control | While objects may reflect a final state, they may also be continually revised over the course of a project lifecycle and reflect transient state. For scenarios of multiple users making updates to the same information, there is a concept of local copies of information based upon a shared repository supporting multiple users. Such shared repository is often referred to as a model server. A model server is similar in concept to a document revision server, but is able to identify changes declared on a per-object basis rather than inferring changes from differences in text. A model server has a concept of revisions on a per-project basis, where each revision consists of a set of changes to contained objects by a particular user at a particular time. | replaced | General caveat: objects in the real world have a lifetime; objects (as IT artefacts) have another one, and the correspondence between these must be carefully thought over and documented. Concerning the time-dependency, RDF/OWL offers two basic possibilities: using temporal objects, and using timestamps to annotate properties. In the particular case of observations, specifications, or predictions, the SSN model is the preferred presentation. Concerning provenance of information, the provenance ontology (PROV-O) is generally used. In both cases, an adapter and transformation rules could be envisaged. |
 | Software Identity | IfcRoot has a GlobalId attribute, of type IfcGloballyUniqueId (a GUID; a 128-bit number) | replaced | RDF/OWL uses URIs. Introducing a GUID property for backward IFC compatibility can of course be envisaged (1) |
-
-## Object attributes (4.1.3)
 
 ## Object composition (4.1.4)
 
