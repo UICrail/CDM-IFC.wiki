@@ -29,6 +29,11 @@ Loading IfcOwl 4.3 ADD2 in Protégé reveals 27 unsatisfiable classes (reasoner:
 
 ## Interfacing IfcOwl with other CDM components
 
+Two aspects are being considered:
+
+* **Adapters**: lightweight ontologies will be needed to create semantic links between IFC and other models. This is not a weakness of the system, but the (moderate) price to pay for federating models: as ontologies are developed independently, their joint usage requires explicit, formal, managed relationships to be established a posteriori.
+* **Aggregation tools:** in order to use IFC with other models, users have to specify which models (or parts of models) to use. Another project, [OntoJSON](https://github.com/Airy59/OntoJSON), provides an application allowing users to define the perimeter of relevant models and ensure they are a coherent whole. In addition, OntoJSON allows to derive a fully conformant JSON schema for practical use, even though the preferred (but less popular) option would be to use a suitable RDF serialization (Turtle, N-Triples, binary...).
+
 # References
 <a id="bSI01"></a>[bSI01]: buildingSMART final standard: The IfcOWL ontology. Published by buildingSMART International on March 29, 2017.
 
