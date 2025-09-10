@@ -13,6 +13,8 @@ Provisional version used here, matching IFC 4.3 ADD2, is [available on this webs
 ### Other technologies: Labeled Property Graph
 In 2023, Zhu Junxiang et al. proposed an alternative representation of IFC classes using a Labeled Property Graph implemented in Neo4J [[Zhu01]](#Zhu01).
 
+We will not enter the "RDF vs. LPG" debate, only noting that the recent RDF update brings both options that are already close even closer.
+
 ## Evolution
 The announced evolution towards IFC 5 is documented in [the public IFC 5 Github](https://github.com/buildingSMART/IFC5-development/tree/main). IFC 5 is currently at alpha stage.
 
