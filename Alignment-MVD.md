@@ -53,7 +53,7 @@ The list of features follows source (1). The section numbers in brackets reflect
 
 | Feature | Short description | Status | Comments |
 | ---- | ---- | ---- | ---- |
-| Alignment aggregation to Projects | Every IfcAlignment must be related to IfcProject using the IfcRelAggregates relationship - either directly or indirectly. The indirect case is when a child alignment is aggregated to a parent alignment. In this case, only the parent alignment must be related to IfcProject.
+| Alignment aggregation to Projects | Every IfcAlignment must be related to IfcProject using the IfcRelAggregates relationship - either directly or indirectly. The indirect case is when a child alignment is aggregated to a parent alignment. In this case, only the parent alignment must be related to IfcProject. |  | [IfcProject](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProject.htm) establishes the context for information to be exchanged or shared, and it **may** represent a construction project **but does not have to**. The IfcProject's main purpose in an exchange structure is to provide the root instance and the context for all other information items included." |
 
 ## Object connectivity (4.1.5)
 
