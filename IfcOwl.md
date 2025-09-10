@@ -24,8 +24,9 @@ In the future, the most likely scenario(s) would be (__awaiting confirmation by 
 * bSI maintaining IfcOwl in parallel to other formal representations (UML) and Web publication (bSDD), requiring a limited update of the model transformation principles (UML to OWL) and tools.
 
 # Encountered issues
-## IfcOwl "per se"
-Loading IfcOwl 4.3 ADD2 in Protégé reveals 27 unsatisfiable classes (reasoner: Pellet or HermiT). Importing IfcOwl in RSM in another tool (Eddy 3.7, using HermiT) leads to the same result.
+
+## IfcOwl alone
+Loading IfcOwl 4.3 ADD2 in Protégé reveals 27 unsatisfiable classes (reasoner: Pellet or HermiT). Importing IfcOwl into another ontology tool (Eddy 3.7, using HermiT) leads to the same result.
 
 ## Interfacing IfcOwl with other CDM components
 
