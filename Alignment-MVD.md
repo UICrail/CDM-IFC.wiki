@@ -51,6 +51,10 @@ The list of features follows source (1). The section numbers in brackets reflect
 
 ## Object composition (4.1.4)
 
+| Feature | Short description | Status | Comments |
+| ---- | ---- | ---- | ---- |
+| Alignment aggregation to Projects | Every IfcAlignment must be related to IfcProject using the IfcRelAggregates relationship - either directly or indirectly. The indirect case is when a child alignment is aggregated to a parent alignment. In this case, only the parent alignment must be related to IfcProject.
+
 ## Object connectivity (4.1.5)
 
 ## Object definition (4.1.6)
