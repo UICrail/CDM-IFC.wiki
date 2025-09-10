@@ -8,4 +8,6 @@ BIM information is exchanged in the context of an IfcProject that provides the c
 
 IFC provides one sibling class (IfcProjectLibrary) and an abstract superclass (IfcContext). Rather than altering the definition of IfcProject, we should define other relevant contexts and derive them from IfcContext or IfcProject, whatever is appropriate.
 
+# Proposed solution
+
 These extensions should become part of the CDM-IFC adapter. The adapter could also involve other ontologies such as PROV-O or CIDOC CRM, since we are talking here about "documentation": here, we are addressing concepts that are hardly related to the buildings or tracks domain, but are related to information management. CIDOC CRM was initially designed for usage in cultural heritage matters, but this should not be a deterrent.
