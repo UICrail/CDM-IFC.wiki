@@ -28,7 +28,7 @@ GeoSPARQL can handle 3D data storage by means of extended serialization formats:
 
 > Note 2: GML3 (i.e. version 3) is an OGC standard, also published as ISO 19136:2007.
 
-However, to date, GeoSPARQL spatial functions, such as geof:sfIntersects, only consider 2D projections. Vertically stacked bodies would be identified as intersecting.
+However, to date, GeoSPARQL spatial functions, such as geof:sfIntersects, only consider 2D projections. Vertically stacked bodies would be identified as intersecting by this function.
 
 Possible workarounds include hybrid software solutions, using PostGIS functions such as `ST_3DIntersects`, or custom GeoSPARQL extensions such as those provided aby Apache JENA.
 
