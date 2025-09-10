@@ -53,7 +53,18 @@ The list of features follows source (1). The section numbers in brackets reflect
 
 | Feature | Short description | Status | Comments |
 | ---- | ---- | ---- | ---- |
-| Alignment aggregation to Projects | Every IfcAlignment must be related to IfcProject using the IfcRelAggregates relationship - either directly or indirectly. The indirect case is when a child alignment is aggregated to a parent alignment. In this case, only the parent alignment must be related to IfcProject. |  | [IfcProject](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProject.htm) establishes the context for information to be exchanged or shared, and it **may** represent a construction project **but does not have to**. The IfcProject's main purpose in an exchange structure is to provide the root instance and the context for all other information items included." |
+| Alignment aggregation to Projects | (quoted from bSI) Every IfcAlignment **must** be related to IfcProject using the IfcRelAggregates relationship - either directly or indirectly. The indirect case is when a child alignment is aggregated to a parent alignment. In this case, only the parent alignment must be related to IfcProject. |  | [IfcProject](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/IfcProject.htm) establishes the context for information to be exchanged or shared, and it **may** represent a construction project **but does not have to**. The IfcProject's main purpose in an exchange structure is to provide the root instance and the context for all other information items included." |
+| Element composition | Provision of an aggregation structure where the element is part of another element representing the composite. The part then provides, if such concepts are in scope of the Model View Definition, exclusively the following:
+
+    Body Geometry — The partial body shape representation and its placement;
+    Material — The material information for the part.
+
+The part may also provide, in addition to the aggregate, more specifically the following:
+
+    Property Sets — The parts may have individual property sets assigned, solely or in addition to the composite;
+    Quantity Sets — The parts may have individual quantity sets assigned, solely or in addition to the composite.
+
+The part should not be contained in the spatial hierarchy, i.e. the concept Spatial Containment shall not be used at the level of parts. The part is contained in the spatial structure by the spatial containment of its composite. | | |
 
 ## Object connectivity (4.1.5)
 
