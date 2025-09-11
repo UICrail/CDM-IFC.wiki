@@ -14,4 +14,4 @@ Rather than altering the definition of IfcProject, we should define other releva
 
 The adapter could also involve other ontologies such as PROV-O or CIDOC CRM, since we are talking here about "documentation": here, we are addressing concepts that are hardly related to the buildings or tracks domain, but are related to information management. CIDOC CRM was initially designed for usage in cultural heritage matters, but this should not be a deterrent.
 
-Please note that adapters may consider to define not only subclasses, but also equivalent classes or superclasses (e.g. links to higher level ontologies) _when needed_.
+_Please note that adapters may consider to define not only subclasses, but also equivalent classes or superclasses (e.g. links to higher level ontologies) when needed_.
