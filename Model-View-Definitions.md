@@ -15,6 +15,7 @@ Some quotes (headers added):
 > - What data must be excluded
 > - How entities are structured and related
 > - How concepts like classification, material assignment, and containment are applied
+
 > This means an MVD is not merely a subset of IFC — it redefines how IFC is used for a specific context. In other words: an MVD is a standard for a specific use-case. This introduces the potential for deviation.
 
 # Criticism and recommendations
