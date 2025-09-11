@@ -2,7 +2,7 @@
 
 The bSI website has a [page](https://technical.buildingsmart.org/standards/ifc/mvd/) defining MVDs and their purpose.
 
-Some quotes (headers added):
+Some extensive quotes (headers added):
 
 ## MVDs are standards
 
