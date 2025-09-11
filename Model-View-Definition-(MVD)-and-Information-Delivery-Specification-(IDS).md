@@ -1,3 +1,13 @@
+# In a nutshell
+
+The IFC schema is a "data model" for BIM. It is available in EXPRESS, a text-based formal language with expressiveness close to UML.
+
+The IFC schema is not the only relevant standard defined by bSI. Other, complementary standards are:
+* Model View Definitions (MVDs), defining coherent subsets if IFC for broad sets of use cases. Some MVDs are defined by users, others are provided by bSI. The machine-readable structure of MVDs is an [XML schema that has faced some challenges](https://technical.buildingsmart.org/standards/ifc/mvd/mvdxml/). MVDs are otherwise available as documents (PDF or HTML), and [listed here](https://technical.buildingsmart.org/standards/ifc/mvd/mvd-database/); the MVD for alignment is [specified here](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/concepts/content.html) and merely ticks off a list of concepts that are relevant to Alignments and refers to rules for using the IFC artefacts that are part of the IFC4.3ADD2 delivery, and therefore are independent of use cases. We can therefore be satisfied that the MVD for alignment does not "re-interpret" the IFC standards
+* [Information Delivery Specifications]() (IDSs), defining the user requirements for a particular use case. IDS is a [standard in development](https://www.buildingsmart.org/what-is-information-delivery-specification-ids/), best illustrated by its [user manual](https://github.com/buildingSMART/IDS/blob/development/Documentation/UserManual/README.md). The machine-readable structure of an IDS is defined in XML; [examples](https://github.com/buildingSMART/IDS/blob/development/Documentation/Examples/IDS_wooden-windows.ids) can be found in the IDS Github repository.
+
+
+
 # Definition of... Model View Definition (MVD)
 
 The bSI website has a [page](https://technical.buildingsmart.org/standards/ifc/mvd/) defining MVDs and their purpose.
