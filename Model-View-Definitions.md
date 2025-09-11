@@ -10,11 +10,11 @@ Some quotes (headers added):
 
 ## MVDs are not just filters
 
-At a glance, an MVD might appear to be a simple filter or constraint applied to the broader IFC schema. But in practice, an MVD does much more. It defines:
+> At a glance, an MVD might appear to be a simple filter or constraint applied to the broader IFC schema. But in practice, an MVD does much more. It defines:
 
     What data must be present (e.g., geometry, properties, relationships)
     What data must be excluded
     How entities are structured and related
     How concepts like classification, material assignment, and containment are applied
 
-This means an MVD is not merely a subset of IFC — it redefines how IFC is used for a specific context. In other words: an MVD is a standard for a specific use-case. This introduces the potential for deviation.
+> This means an MVD is not merely a subset of IFC — it redefines how IFC is used for a specific context. In other words: an MVD is a standard for a specific use-case. This introduces the potential for deviation.
