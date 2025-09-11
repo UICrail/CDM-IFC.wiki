@@ -18,7 +18,7 @@ Some extensive quotes (headers added):
 
 > This means an MVD is not merely a subset of IFC — it redefines how IFC is used for a specific context. In other words: an MVD is a standard for a specific use-case. This introduces the potential for deviation.
 
-# Criticism and recommendations
+# Criticism and recommendations by bSI
 
 The bSI website goes on listing some criticism about, precisely, actual "deviations" that were observed in currently available MVDs.
 
