@@ -6,8 +6,12 @@ BIM information is exchanged in the context of an IfcProject that provides the c
 
 "May represent" invites to the definition of similar or broader concepts, corresponding to other such contexts as "Network Statement", "Short notice amendments to Network Statement annexes", "Register of infrastructure", etc.
 
-IFC provides one sibling class (IfcProjectLibrary) and an abstract superclass (IfcContext). Rather than altering the definition of IfcProject, we should define other relevant contexts and derive them from IfcContext or IfcProject, whatever is appropriate.
+IFC provides one sibling class (IfcProjectLibrary) and an abstract superclass (IfcContext).
 
 # Proposed solution
 
-These extensions should become part of the CDM-IFC adapter. The adapter could also involve other ontologies such as PROV-O or CIDOC CRM, since we are talking here about "documentation": here, we are addressing concepts that are hardly related to the buildings or tracks domain, but are related to information management. CIDOC CRM was initially designed for usage in cultural heritage matters, but this should not be a deterrent.
+Rather than altering the definition of IfcProject, we should define other relevant contexts and derive them from IfcContext or IfcProject, whatever is appropriate. These extensions should become part of the CDM-IFC adapter.
+
+The adapter could also involve other ontologies such as PROV-O or CIDOC CRM, since we are talking here about "documentation": here, we are addressing concepts that are hardly related to the buildings or tracks domain, but are related to information management. CIDOC CRM was initially designed for usage in cultural heritage matters, but this should not be a deterrent.
+
+Please note that adapters may consider to define not only subclasses, but also equivalent classes or superclasses (e.g. links to higher level ontologies) _when needed_.
