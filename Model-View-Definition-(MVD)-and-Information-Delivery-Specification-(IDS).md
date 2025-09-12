@@ -1,6 +1,6 @@
 # In a nutshell
 
-The IFC schema is a "data model" for BIM. It is available in EXPRESS, a text-based formal language with expressiveness close to UML.
+The IFC schema is a "data model" for BIM. It is available in the EXPRESS data specification language ([ISO 10303-11](https://www.iso.org/standard/38047.html)) , a text-based formal language with expressiveness close to UML.
 
 The IFC schema is not the only relevant standard defined by bSI. Other, complementary standards are:
 * Model View Definitions (MVDs), defining coherent subsets if IFC for broad sets of use cases. Historically, some MVDs were defined by users, while others were provided by bSI. The machine-readable structure of MVDs is an [XML schema that has faced some challenges](https://technical.buildingsmart.org/standards/ifc/mvd/mvdxml/). MVDs are otherwise available as documents (PDF or HTML), and [listed here](https://technical.buildingsmart.org/standards/ifc/mvd/mvd-database/); the MVD for alignment is [specified here](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/concepts/content.html). The alignment MVD ticks off those IFC concepts that are relevant to Alignments, and refers to rules for using the IFC artefacts that are part of the IFC4.3ADD2 delivery. These rules are applicable to _any_ use case that needs the artefacts; they were not laid down specifically for Alignment. We can therefore be satisfied that the MVD for alignment does not "re-interpret" the IFC standards, but filters those IFC artefacts that are relevant and states, in plain English, general usage rules that are not formally described in EXPRESS.
@@ -53,4 +53,4 @@ An outlook is then provided, on the same page, by bSI, and we quote it extensive
 
 # MVD formalism
 
-MVDs can be delivered using 
+to be continued - main source: 
