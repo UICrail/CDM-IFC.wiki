@@ -2,7 +2,7 @@
 
 The Alignment MVD (Model View Definition) is currently documented in the Ifc4.3 spec, and under approval.
 
-In IFC, MVDs are subsets of the IFC Schema complemented with rules for usage that are not formally available in the IFC schema. Quoting from [the IFC 4.3ADD2 public website](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/property/Scope.htm):
+In IFC, MVDs are subsets of the IFC Schema complemented with rules for usage that are not formally expressed in the IFC schema. Quoting from [the IFC 4.3ADD2 public website](https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/property/Scope.htm):
 > A particular MVD is defined to support one or many recognized workflows in the construction and facility management industry sector. Each workflow identifies data exchange requirements for software applications. Conforming software applications need to identity the model view definition they conform to.
 
 MVDs are distinct from the IFC schema, and part of the IFC standard. MVDs are not supposed to re-interpret the concepts defined in the IFC Schema.
