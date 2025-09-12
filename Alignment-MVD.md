@@ -13,7 +13,7 @@ For the purposes of the CDM development:
 * some parts of IFC schema integrated into the Alignment MVD are not relevant (e.g. list of materials: we focus on design rather than construction).
 * other parts of the IFC schema are relevant but overlap with other CDM components that are given priority in the context of the current Project. It is not part of the Project to arbitrate and eliminate overlaps, since such elimination can only be a long-term goal for CDM governance.
 
-_Note: eliminating overlaps between models is not necessary and might even not be recommendable - this is definitely a subject to be further investigated in the course of governance discussions. Our current Project focus is semantic alignment and safe transformations between models, using adapters (light interfaces) rather than eliminating anything, which is the reasonable and indispensable short-term option._
+_Note: eliminating overlaps between models is not necessary and might sometimes not be recommendable - this is definitely a subject to be further investigated in the course of CDM governance discussions. Our current MOTIONAL Project focus is semantic alignment and safe transformations between models, which is the reasonable and indispensable short-term goal, using adapters (light interfaces)._
 
 # Sources
 
