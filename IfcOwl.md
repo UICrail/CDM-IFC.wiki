@@ -37,10 +37,26 @@ Some problems arise from the handling of reverse properties, when the direct pro
 
 ## Interfacing IfcOwl with other CDM components
 
-Two aspects are being considered:
+Several aspects are being considered:
 
 * **Adapters**: lightweight ontologies will be needed to create semantic links between IFC and other models. This is not a weakness of the system, but the (moderate) price to pay for federating models: as ontologies are developed independently, their joint usage requires explicit, formal, managed relationships to be established a posteriori. Adapters may introduce some extra classes, but mainly would make use of class relationships (subclassOf, equivalentClass), class extensions, and subproperties of already existing properties.
 * **Aggregation tools:** in order to use IFC with other models, users have to specify which models (or parts of models) to use. Another project, [OntoJSON](https://github.com/Airy59/OntoJSON), provides an application allowing users to define the perimeter of relevant models and ensure they are a coherent whole. In addition, OntoJSON allows to derive a fully conformant JSON schema for practical use, even though the preferred (but less popular) option would be to use a suitable RDF serialization (Turtle, N-Triples, binary...).
+* **IfcOwl itself**: the EXPRESS to OWL transformation result was initially intended to be a "true copy" of the standard IFC schema. Some adaptations had to be performed because of fundamental differences between the modelling languages, or because some widespread notions found in the IFC schema (quantities, units) should no longer use bespoke artefacts (xsd:decimal rather than IfcReal), for the sake of interoperability.
+
+## Reshaping IfcOwl
+### Modeling language gap: EXPRESS vs. OWL
+**Overall language expressiveness**: given the foreseen scope and usage of IFC data, the choice of EXPRESS (ISO10303-11:2024) looks in retrospect a sound one. The expressiveness of EXPRESS compares favourably to UML2.5 class diagrams + OCL, and its text format is more stable and more easily parsed than UML XMI.
+
+In the same context, OWL + SHACL (for constraints) is more than sufficiently expressive. Exception is the function definition that is currently a primitive of EXPRESS that is sometimes used by the IFC schema, and to which the reasoning capabilities of OWL are not an exact equivalent (SPARQL extensions of SHACL could be put at use to emulate EXPRESS functions, if at all needed).
+
+**Property definition and handling**: in EXPRESS, attributes are scoped in their containing entity; in OWL, properties (matching EXPRESS attributes) are first-class entities that can be constrained according to the class (matching EXPRESS entity) that uses them. Also, EXPRESS is much less restrictive when it comes to mix types and entities, while OWL strictly separates data properties from object properties.
+
+###Quantities and Units
+Over time, the IFC schema provides a comprehensive description of quantities and units, for which there would be now more or less "standard" solutions like the QUDT or UCUM ontologies.
+
+Relinquishing the proprietary quantities and units description would be an important first step towards enlarging the usage of IFC. Maintaining the proprietary description and moving it to OWL is not appealing though, given the peculiarities of our formal languages: EXPRESS allows to mix types and entities in SELECT statement, providing the user with the possibility of valuing a length with an object or with a data type for instance. Opposite to that, OWL strictly separates object properties form data properties.
+
+
 
 # References
 <a id="bSI01"></a>[bSI01]: buildingSMART final standard: The IfcOWL ontology. Published by buildingSMART International on March 29, 2017.
