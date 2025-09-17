@@ -51,7 +51,9 @@ Several aspects are under consideration:
 
 In the same context, OWL + SHACL (for constraints) is more than sufficiently expressive. Exception is the function and rule definition that is currently a primitive of EXPRESS, and to which the reasoning capabilities of OWL are not an exact equivalent (SPARQL extensions of SHACL could be put at use to emulate EXPRESS functions, if at all needed; SWRL rules also could be envisaged if absolutely needed).
 
-**Property definition and handling**: in EXPRESS, attributes are scoped in their containing entity; in OWL, properties (matching EXPRESS attributes) are first-class entities that can be constrained according to the class (matching EXPRESS entity) that uses them. Also, EXPRESS is much less restrictive when it comes to mix types and entities, while OWL strictly separates data properties from object properties.
+**Property definition and handling**:
+- in EXPRESS, attributes are scoped by their containing entity; in OWL, properties (matching EXPRESS attributes) are first-class entities that can be constrained according to the class (matching EXPRESS entity) that uses them.
+- EXPRESS is much less restrictive when it comes to mix types and entities, while OWL strictly separates data properties from object properties.
 
 ### Quantities and Units
 
