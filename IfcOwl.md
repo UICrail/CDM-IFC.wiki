@@ -44,14 +44,17 @@ Several aspects are being considered:
 * **IfcOwl itself**: the EXPRESS to OWL transformation result was initially intended to be a "true copy" of the standard IFC schema. Some adaptations had to be performed because of fundamental differences between the modelling languages, or because some widespread notions found in the IFC schema (quantities, units) should no longer use bespoke artefacts (xsd:decimal rather than IfcReal), for the sake of interoperability.
 
 ## Reshaping IfcOwl
+
 ### Modeling language gap: EXPRESS vs. OWL
-**Overall language expressiveness**: given the foreseen scope and usage of IFC data, the choice of EXPRESS (ISO10303-11:2024) looks in retrospect a sound one. The expressiveness of EXPRESS compares favourably to UML2.5 class diagrams + OCL, and its text format is more stable and more easily parsed than UML XMI.
+
+**Overall language expressiveness**: given the foreseen scope and usage of IFC data, the choice of [EXPRESS (ISO10303-11:2024)](https://www.iso.org/standard/38047.html) looks in retrospect a sound one. The expressiveness of EXPRESS compares favourably to UML2.5 class diagrams + OCL, and its text format is more stable and more easily parsed than UML XMI.
 
 In the same context, OWL + SHACL (for constraints) is more than sufficiently expressive. Exception is the function definition that is currently a primitive of EXPRESS that is sometimes used by the IFC schema, and to which the reasoning capabilities of OWL are not an exact equivalent (SPARQL extensions of SHACL could be put at use to emulate EXPRESS functions, if at all needed).
 
 **Property definition and handling**: in EXPRESS, attributes are scoped in their containing entity; in OWL, properties (matching EXPRESS attributes) are first-class entities that can be constrained according to the class (matching EXPRESS entity) that uses them. Also, EXPRESS is much less restrictive when it comes to mix types and entities, while OWL strictly separates data properties from object properties.
 
 ###Quantities and Units
+
 Over time, the IFC schema provides a comprehensive description of quantities and units, for which there would be now more or less "standard" solutions like the QUDT or UCUM ontologies.
 
 Relinquishing the proprietary quantities and units description would be an important first step towards enlarging the usage of IFC. Maintaining the proprietary description and moving it to OWL is not appealing though, given the peculiarities of our formal languages: EXPRESS allows to mix types and entities in SELECT statement, providing the user with the possibility of valuing a length with an object or with a data type for instance. Opposite to that, OWL strictly separates object properties form data properties.
