@@ -11,30 +11,35 @@ Provisional version used here, matching IFC 4.3 ADD2, is [available on this webs
 (about BOT)
 
 ### Other technologies: Labeled Property Graph
-In 2023, Zhu Junxiang et al. proposed an alternative representation of IFC classes using a Labeled Property Graph implemented in Neo4J [[Zhu01]](#Zhu01).
+In 2023, Zhu Junxiang et al. proposed an alternative representation of IFC classes using a Labeled Property Graph ("LPG") implemented in Neo4J [[Zhu01]](#Zhu01).
 
-We will not enter the "RDF vs. LPG" debate, only noting that the recent RDF update brings both options that are already close even closer.
+We will not enter the "RDF vs. LPG" debate, only noting that the recent RDF updates brings both options that are already close even closer.
 
 ## Evolution
 The announced evolution towards IFC 5 is documented in [the public IFC 5 Github](https://github.com/buildingSMART/IFC5-development/tree/main). IFC 5 is currently at alpha stage.
 
-For serialization, the goal of IFC 5 is to evolve towards JSON while ensuring a transition from the current STEP format. For the modeling part, UML was evoked as a possible replacement for EXPRESS. The IFC 5 Github does not currently expose works in that field. On the other hand, sample serialized data in the Github identify their type by referring to a bSDD URL. bSDD itself can be seen as a a sort of ontology with ample metadata (definitions, references), while Descriptive Logic aspects such as class hierarchies are textually described but not directly computable.
+For serialization, the goal of IFC 5 is to evolve towards JSON while ensuring a transition from the current STEP format. For the modeling part, UML was evoked as a possible replacement for EXPRESS. The IFC 5 Github does not currently expose works in that field. On the other hand, sample serialized data in the Github identify their type by referring to a bSDD URL. bSDD itself can be seen as a a sort of ontology with a wider scope (not just IFC), abundant metadata (definitions, references), while Descriptive Logic aspects such as class and property hierarchies are textually described but not directly computable.
 
-> Note: IFC makes extensive use of EXPRESS functions and rules. Such functions and rules were outside scope of IfcOwl in 2017 [[bSI01, sections 2.8 and 2.9]](#bSI01) and are not to be found in later versions. Functions and rules cannot generally be expressed in UML class diagrams and would logically require OCL (Object Constraint Language, specified under UML 1.1 ff. since 1997). Whether and when they could be implemented as SHACL shapes, complementing a future version of IfcOWL, is an open debate. See also [Issue #44 on the IFC 5 Github](https://github.com/buildingSMART/IFC5-development/issues/44), where it appears that EXPRESS function and rules are not IFC5 top priority.
+> Note: IFC makes extensive use of EXPRESS functions and rules. Such functions and rules were outside scope of IfcOwl in 2017 [[bSI01, sections 2.8 and 2.9]](#bSI01) and are not to be found in later versions. Functions and rules cannot generally be expressed in UML class diagrams and would require at least OCL (Object Constraint Language, specified under UML 1.1 ff. since 1997). Whether and when they could be implemented as SHACL shapes, complementing a future version of IfcOWL, is an open debate: roughly, SHACL can accomodate regular expressions and some conditionals, but a deeper analysis would be needed.
+
+See also [Issue #44 on the IFC 5 Github](https://github.com/buildingSMART/IFC5-development/issues/44), where it appears that EXPRESS function and rules are not IFC5 top priority.
 
 In the future, the most likely scenario(s) would be (__awaiting confirmation by bSI__):
-* bSI maintaining IfcOwl in parallel to other formal representations (UML) and Web publication (bSDD), requiring a limited update of the model transformation principles (UML to OWL) and tools.
+* bSI maintaining IfcOwl in parallel to other formal representations (EXPRESS schema...) and Web publication (bSDD), requiring a limited update of the model transformation principles (EXPRESS to OWL) and tools.
 
 # Encountered issues
 
 ## IfcOwl alone
-Loading IfcOwl 4.3 ADD2 in Protégé reveals 27 unsatisfiable classes (reasoner: Pellet or HermiT). Importing IfcOwl into another ontology tool (Eddy 3.7, using HermiT) leads to the same result.
+
+Loading IfcOwl 4.3 ADD2 in Protégé reveals 27 unsatisfiable classes (reasoner: Pellet or HermiT). Importing IfcOwl into another ontology tool (Eddy 3.7, using HermiT) leads, as expected to the same result.
+
+Some problems arise from the handling of reverse properties, when the direct properties domain are disjoint classes: this would be a minor and easily corrected "bug".
 
 ## Interfacing IfcOwl with other CDM components
 
 Two aspects are being considered:
 
-* **Adapters**: lightweight ontologies will be needed to create semantic links between IFC and other models. This is not a weakness of the system, but the (moderate) price to pay for federating models: as ontologies are developed independently, their joint usage requires explicit, formal, managed relationships to be established a posteriori.
+* **Adapters**: lightweight ontologies will be needed to create semantic links between IFC and other models. This is not a weakness of the system, but the (moderate) price to pay for federating models: as ontologies are developed independently, their joint usage requires explicit, formal, managed relationships to be established a posteriori. Adapters may introduce some extra classes, but mainly would make use of class relationships (subclassOf, equivalentClass), class extensions, and subproperties of already existing properties.
 * **Aggregation tools:** in order to use IFC with other models, users have to specify which models (or parts of models) to use. Another project, [OntoJSON](https://github.com/Airy59/OntoJSON), provides an application allowing users to define the perimeter of relevant models and ensure they are a coherent whole. In addition, OntoJSON allows to derive a fully conformant JSON schema for practical use, even though the preferred (but less popular) option would be to use a suitable RDF serialization (Turtle, N-Triples, binary...).
 
 # References
