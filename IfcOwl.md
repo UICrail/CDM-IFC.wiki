@@ -49,7 +49,7 @@ Several aspects are under consideration:
 
 **Overall language expressiveness**: given the foreseen scope and usage of IFC data, the choice of [EXPRESS (ISO10303-11:2024)](https://www.iso.org/standard/38047.html) looks in retrospect a sound one. The expressiveness of EXPRESS compares favourably to UML2.5 class diagrams + OCL (Object Constraint Language), and its text format is more stable and more easily parsed than UML XMI.
 
-In the same context, OWL + SHACL (for constraints) is more than sufficiently expressive. Exception is the function definition that is currently a primitive of EXPRESS that is sometimes used by the IFC schema, and to which the reasoning capabilities of OWL are not an exact equivalent (SPARQL extensions of SHACL could be put at use to emulate EXPRESS functions, if at all needed).
+In the same context, OWL + SHACL (for constraints) is more than sufficiently expressive. Exception is the function and rule definition that is currently a primitive of EXPRESS, and to which the reasoning capabilities of OWL are not an exact equivalent (SPARQL extensions of SHACL could be put at use to emulate EXPRESS functions, if at all needed; SWRL rules also could be envisaged if absolutely needed).
 
 **Property definition and handling**: in EXPRESS, attributes are scoped in their containing entity; in OWL, properties (matching EXPRESS attributes) are first-class entities that can be constrained according to the class (matching EXPRESS entity) that uses them. Also, EXPRESS is much less restrictive when it comes to mix types and entities, while OWL strictly separates data properties from object properties.
 
