@@ -76,12 +76,13 @@ Another transformer is under development for the purpose of the MOTIONAL project
 **Further research**:
 We remind the initial ambition of IfcOwl, which was to provide a full equivalent formulation of the IFC schema standard (published in EXPRESS).
 
-When formal languages are different, how should be "full equivalent" be understood?
+When formal languages are different, models can hardly be called equal (as in "bitwise equality"), how should be "full equivalent" be understood?
 
 - In a formal way, such as "demonstrated possibility of round-tripping"?
-- In a semantic way, such as "presenting the same notions (concepts, relationships)?
+- In a semantic way, such as "presenting the same notions (concepts, relationships)", up to isomorphism?
 - In a practical way, such as "equally adequate for a range of usages"?
 
+These questions may need concrete, clear, and usable answers in the context of system certification.
 
 # References
 
