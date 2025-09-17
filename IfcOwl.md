@@ -47,7 +47,7 @@ Several aspects are being considered:
 
 ### Modeling language gap: EXPRESS vs. OWL
 
-**Overall language expressiveness**: given the foreseen scope and usage of IFC data, the choice of [EXPRESS (ISO10303-11:2024)](https://www.iso.org/standard/38047.html) looks in retrospect a sound one. The expressiveness of EXPRESS compares favourably to UML2.5 class diagrams + OCL, and its text format is more stable and more easily parsed than UML XMI.
+**Overall language expressiveness**: given the foreseen scope and usage of IFC data, the choice of [EXPRESS (ISO10303-11:2024)](https://www.iso.org/standard/38047.html) looks in retrospect a sound one. The expressiveness of EXPRESS compares favourably to UML2.5 class diagrams + OCL (Object Constraint Language), and its text format is more stable and more easily parsed than UML XMI.
 
 In the same context, OWL + SHACL (for constraints) is more than sufficiently expressive. Exception is the function definition that is currently a primitive of EXPRESS that is sometimes used by the IFC schema, and to which the reasoning capabilities of OWL are not an exact equivalent (SPARQL extensions of SHACL could be put at use to emulate EXPRESS functions, if at all needed).
 
@@ -60,6 +60,7 @@ Over time, the IFC schema provides a comprehensive description of quantities and
 Relinquishing the proprietary quantities and units description would be an important first step towards enlarging the usage of IFC. Maintaining the proprietary description and moving it to OWL is not appealing though, given the peculiarities of our formal languages: EXPRESS allows to mix types and entities in SELECT statement, providing the user with the possibility of valuing a length with an object or with a data type for instance. Opposite to that, OWL strictly separates object properties form data properties.
 
 ###Proposals
+
 There is no pre-existing, available, general-purpose EXPRESS to OWL model transformer.
 
 The transformer initially proposed by Pauwels, Terkaj &al., while still functional, is not publicly available.
@@ -68,6 +69,7 @@ Another transformer is under development for the purpose of the MOTIONAL project
 
 
 # References
+
 <a id="bSI01"></a>[bSI01]: buildingSMART final standard: The IfcOWL ontology. Published by buildingSMART International on March 29, 2017.
 
 <a id="Zhu01"></a>[Zhu01]: IFC-graph for facilitating building information access and query, Zhu Junxiang & al., in Automation in Construction 148 (2023) 104778
