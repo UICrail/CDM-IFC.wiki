@@ -55,6 +55,8 @@ In the same context, OWL + SHACL (for constraints) is more than sufficiently exp
 - in EXPRESS, attributes are scoped by their containing entity; in OWL, properties (matching EXPRESS attributes) are first-class entities that can be constrained according to the class (matching EXPRESS entity) that uses them.
 - EXPRESS is much less restrictive when it comes to mix types and entities, while OWL strictly separates data properties from object properties.
 
+Bottom line is, OWL is much more economic in expressing attributes / properties, since their definition is separated from their usage. Here, the EXPRESS to OWL conversion shall have to balance OWL expressive power with similarity to the original EXPRESS schema.
+
 ### Quantities and Units
 
 Over time, the IFC schema provides a comprehensive description of quantities and units, for which there would be now more or less "standard" solutions like the QUDT or UCUM ontologies.
@@ -63,11 +65,22 @@ Relinquishing the proprietary quantities and units description would be an impor
 
 ### Proposals
 
+**EXPRESS to OWL transformation of the IFC schema**:
+
 There is no pre-existing, available, general-purpose EXPRESS to OWL model transformer.
 
 The transformer initially proposed by Pauwels, Terkaj &al., while still functional, is not publicly available.
 
 Another transformer is under development for the purpose of the MOTIONAL project and other projects. It is on [GitHub](https://github.com/Airy59/EXPRESStoOWL) and will be made public (EUPL 1.2 or similar license) in due time.
+
+**Further research**:
+We remind the initial ambition of IfcOwl, which was to provide a full equivalent formulation of the IFC schema standard (published in EXPRESS).
+
+When formal languages are different, how should be "full equivalent" be understood?
+
+- In a formal way, such as "demonstrated possibility of round-tripping"?
+- In a semantic way, such as "presenting the same notions (concepts, relationships)?
+- In a practical way, such as "equally adequate for a range of usages"?
 
 
 # References
