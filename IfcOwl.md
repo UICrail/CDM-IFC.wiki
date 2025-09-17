@@ -56,6 +56,12 @@ Over time, the IFC schema provides a comprehensive description of quantities and
 
 Relinquishing the proprietary quantities and units description would be an important first step towards enlarging the usage of IFC. Maintaining the proprietary description and moving it to OWL is not appealing though, given the peculiarities of our formal languages: EXPRESS allows to mix types and entities in SELECT statement, providing the user with the possibility of valuing a length with an object or with a data type for instance. Opposite to that, OWL strictly separates object properties form data properties.
 
+###Proposals
+There is no pre-existing, available, general-purpose EXPRESS to OWL model transformer.
+
+The transformer initially proposed by Pauwels, Terkaj &al., while still functional, is not publicly available.
+
+Another transformer is under development for the purpose of the MOTIONAL project and other projects. It is on [GitHub](https://github.com/Airy59/EXPRESStoOWL) and will be made public (EUPL 1.2 or similar license) in due time.
 
 
 # References
