@@ -31,15 +31,15 @@ In the future, the most likely scenario(s) would be (__awaiting confirmation by 
 
 ## IfcOwl alone
 
-Loading IfcOwl 4.3 ADD2 in Protégé reveals 27 unsatisfiable classes (reasoner: Pellet or HermiT). Importing IfcOwl into another ontology tool (Eddy 3.7, using HermiT) leads, as expected to the same result.
+Loading IfcOwl 4.3 ADD2 in Protégé reveals 27 unsatisfiable classes (reasoner: Pellet or HermiT). Importing IfcOwl into another ontology tool (Eddy 3.7, using embedded HermiT) leads, as expected, to the same result.
 
-Some problems arise from the handling of reverse properties, when the direct properties domain are disjoint classes: this would be a minor and easily corrected "bug".
+Some problems arise from the handling of reverse properties, when the direct properties domain are disjoint classes: this would be a minor and easily corrected "bug". However a quick fix does not seem advisable, as we will see below.
 
 ## Interfacing IfcOwl with other CDM components
 
-Several aspects are being considered:
+Several aspects are under consideration:
 
-* **Adapters**: lightweight ontologies will be needed to create semantic links between IFC and other models. This is not a weakness of the system, but the (moderate) price to pay for federating models: as ontologies are developed independently, their joint usage requires explicit, formal, managed relationships to be established a posteriori. Adapters may introduce some extra classes, but mainly would make use of class relationships (subclassOf, equivalentClass), class extensions, and subproperties of already existing properties.
+* **Adapters**: lightweight ontologies will be needed to create semantic links between IFC and other models. This is not a weakness of the system, but the (moderate) price to pay for federating models: as ontologies were developed independently of each other, they naturally overlap on some subjects (time, space, units...) and do not reference each other. Their joint usage requires explicit, formal, managed relationships to be established a posteriori. Adapters may introduce some extra classes, but mainly would make use of class relationships (subclassOf, equivalentClass), class extensions, and subproperties of already existing properties.
 * **Aggregation tools:** in order to use IFC with other models, users have to specify which models (or parts of models) to use. Another project, [OntoJSON](https://github.com/Airy59/OntoJSON), provides an application allowing users to define the perimeter of relevant models and ensure they are a coherent whole. In addition, OntoJSON allows to derive a fully conformant JSON schema for practical use, even though the preferred (but less popular) option would be to use a suitable RDF serialization (Turtle, N-Triples, binary...).
 * **IfcOwl itself**: the EXPRESS to OWL transformation result was initially intended to be a "true copy" of the standard IFC schema. Some adaptations had to be performed because of fundamental differences between the modelling languages, or because some widespread notions found in the IFC schema (quantities, units) should no longer use bespoke artefacts (xsd:decimal rather than IfcReal), for the sake of interoperability.
 
