@@ -53,13 +53,13 @@ In the same context, OWL + SHACL (for constraints) is more than sufficiently exp
 
 **Property definition and handling**: in EXPRESS, attributes are scoped in their containing entity; in OWL, properties (matching EXPRESS attributes) are first-class entities that can be constrained according to the class (matching EXPRESS entity) that uses them. Also, EXPRESS is much less restrictive when it comes to mix types and entities, while OWL strictly separates data properties from object properties.
 
-###Quantities and Units
+### Quantities and Units
 
 Over time, the IFC schema provides a comprehensive description of quantities and units, for which there would be now more or less "standard" solutions like the QUDT or UCUM ontologies.
 
 Relinquishing the proprietary quantities and units description would be an important first step towards enlarging the usage of IFC. Maintaining the proprietary description and moving it to OWL is not appealing though, given the peculiarities of our formal languages: EXPRESS allows to mix types and entities in SELECT statement, providing the user with the possibility of valuing a length with an object or with a data type for instance. Opposite to that, OWL strictly separates object properties form data properties.
 
-###Proposals
+### Proposals
 
 There is no pre-existing, available, general-purpose EXPRESS to OWL model transformer.
 
